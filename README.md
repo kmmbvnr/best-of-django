@@ -121,50 +121,50 @@ This curated list contains 300 awesome open-source projects with a total of 770K
 
 _Packages to replace or improve the default Django admin interface._
 
-<details><summary><b><a href="https://github.com/farridav/django-jazzmin">django-jazzmin</a></b> (🥇36 ·  ⭐ 1.8K · 📈) - Jazzy theme for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/farridav/django-jazzmin">django-jazzmin</a></b> (🥇36 ·  ⭐ 1.9K) - Jazzy theme for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/farridav/django-jazzmin) (👨‍💻 76 · 🔀 310 · 📦 18K · 📋 310 - 45% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/farridav/django-jazzmin) (👨‍💻 77 · 🔀 320 · 📦 18K · 📋 310 - 45% open · ⏱️ 13.03.2026):
 
 	```
 	git clone https://github.com/farridav/django-jazzmin
 	```
-- [PyPi](https://pypi.org/project/django-jazzmin) (📥 480K / month):
+- [PyPi](https://pypi.org/project/django-jazzmin) (📥 530K / month):
 	```
 	pip install django-jazzmin
 	```
 </details>
-<details><summary><b><a href="https://github.com/fabiocaccamo/django-admin-interface">django-admin-interface</a></b> (🥈33 ·  ⭐ 2K) - djangos default admin interface with superpowers - customizable themes, popup windows replaced by modals and many.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/fabiocaccamo/django-admin-interface">django-admin-interface</a></b> (🥈32 ·  ⭐ 2K) - djangos default admin interface with superpowers - customizable themes, popup windows replaced by modals and many.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/fabiocaccamo/django-admin-interface) (👨‍💻 44 · 🔀 180 · 📦 5.3K · 📋 220 - 5% open · ⏱️ 03.01.2026):
 
 	```
 	git clone https://github.com/fabiocaccamo/django-admin-interface
 	```
-- [PyPi](https://pypi.org/project/django-admin-interface) (📥 230K / month):
+- [PyPi](https://pypi.org/project/django-admin-interface) (📥 260K / month):
 	```
 	pip install django-admin-interface
 	```
 </details>
-<details><summary><b><a href="https://github.com/sehmaschine/django-grappelli">django-grappelli</a></b> (🥈28 ·  ⭐ 3.9K) - A jazzy skin for the Django Admin-Interface (official repository). <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/sehmaschine/django-grappelli">django-grappelli</a></b> (🥈27 ·  ⭐ 3.9K) - A jazzy skin for the Django Admin-Interface (official repository). <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/sehmaschine/django-grappelli) (👨‍💻 91 · 🔀 640 · 📦 6.9K · 📋 740 - 1% open · ⏱️ 27.11.2025):
 
 	```
 	git clone https://github.com/sehmaschine/django-grappelli
 	```
-- [PyPi](https://pypi.org/project/django-grappelli) (📥 300K / month):
+- [PyPi](https://pypi.org/project/django-grappelli) (📥 290K / month):
 	```
 	pip install django-grappelli
 	```
 </details>
-<details><summary><b><a href="https://github.com/otto-torino/django-baton">django-baton</a></b> (🥉27 ·  ⭐ 980) - A cool, modern and responsive django admin application based on bootstrap 5 that brings AI to the Django admin -.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/otto-torino/django-baton">django-baton</a></b> (🥈27 ·  ⭐ 990) - A cool, modern and responsive django admin application based on bootstrap 5 that brings AI to the Django admin -.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/otto-torino/django-baton) (👨‍💻 18 · 🔀 97 · 📦 470 · 📋 190 - 0% open · ⏱️ 22.02.2026):
 
 	```
 	git clone https://github.com/otto-torino/django-baton
 	```
-- [PyPi](https://pypi.org/project/django-baton) (📥 14K / month):
+- [PyPi](https://pypi.org/project/django-baton) (📥 16K / month):
 	```
 	pip install django-baton
 	```
@@ -176,7 +176,7 @@ _Packages to replace or improve the default Django admin interface._
 	```
 	git clone https://github.com/geex-arts/django-jet
 	```
-- [PyPi](https://pypi.org/project/django-jet) (📥 17K / month):
+- [PyPi](https://pypi.org/project/django-jet) (📥 14K / month):
 	```
 	pip install django-jet
 	```
@@ -188,7 +188,7 @@ _Packages to replace or improve the default Django admin interface._
 	```
 	git clone https://github.com/viewflow/django-material
 	```
-- [PyPi](https://pypi.org/project/django-material) (📥 22K / month):
+- [PyPi](https://pypi.org/project/django-material) (📥 23K / month):
 	```
 	pip install django-material
 	```
@@ -200,19 +200,19 @@ _Packages to replace or improve the default Django admin interface._
 	```
 	git clone https://github.com/django-admin-tools/django-admin-tools
 	```
-- [PyPi](https://pypi.org/project/django-admin-tools) (📥 160K / month):
+- [PyPi](https://pypi.org/project/django-admin-tools) (📥 170K / month):
 	```
 	pip install django-admin-tools
 	```
 </details>
-<details><summary><b><a href="https://github.com/byashimov/django-controlcenter">django-controlcenter</a></b> (🥉20 ·  ⭐ 1K) - Set of widgets to build dashboards for Django projects. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/byashimov/django-controlcenter">django-controlcenter</a></b> (🥉20 ·  ⭐ 1K · 💤) - Set of widgets to build dashboards for Django projects. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/byashimov/django-controlcenter) (👨‍💻 19 · 🔀 81 · 📦 93 · 📋 34 - 29% open · ⏱️ 25.03.2025):
+- [GitHub](https://github.com/byashimov/django-controlcenter) (👨‍💻 19 · 🔀 80 · 📦 93 · 📋 34 - 29% open · ⏱️ 25.03.2025):
 
 	```
 	git clone https://github.com/byashimov/django-controlcenter
 	```
-- [PyPi](https://pypi.org/project/django-controlcenter) (📥 12K / month):
+- [PyPi](https://pypi.org/project/django-controlcenter) (📥 13K / month):
 	```
 	pip install django-controlcenter
 	```
@@ -225,36 +225,36 @@ _Packages to replace or improve the default Django admin interface._
 
 <details><summary><b><a href="https://github.com/django-import-export/django-import-export">django-import-export</a></b> (🥇39 ·  ⭐ 3.3K) - Django application and library for importing and exporting data with admin integration. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/django-import-export/django-import-export) (👨‍💻 240 · 🔀 780 · 📦 130K · 📋 1.1K - 2% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/django-import-export/django-import-export) (👨‍💻 240 · 🔀 780 · 📦 130K · 📋 1.1K - 2% open · ⏱️ 05.03.2026):
 
 	```
 	git clone https://github.com/django-import-export/django-import-export
 	```
-- [PyPi](https://pypi.org/project/django-import-export) (📥 2.3M / month):
+- [PyPi](https://pypi.org/project/django-import-export) (📥 2.7M / month):
 	```
 	pip install django-import-export
 	```
 </details>
-<details><summary><b><a href="https://github.com/jrief/django-admin-sortable2">django-admin-sortable2</a></b> (🥈28 ·  ⭐ 870) - Generic drag-and-drop ordering for objects in the Django admin interface. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/jrief/django-admin-sortable2">django-admin-sortable2</a></b> (🥈22 ·  ⭐ 870) - Generic drag-and-drop ordering for objects in the Django admin interface. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/jrief/django-admin-sortable2) (👨‍💻 90 · 🔀 180 · 📦 2.9K · 📋 240 - 17% open · ⏱️ 22.01.2026):
 
 	```
 	git clone https://github.com/jrief/django-admin-sortable2
 	```
-- [PyPi](https://pypi.org/project/django-admin-sortable2) (📥 1.1M / month):
+- [PyPi](https://pypi.org/project/django-admin-sortable2):
 	```
 	pip install django-admin-sortable2
 	```
 </details>
-<details><summary><b><a href="https://github.com/jazzband/django-admin-sortable">django-admin-sortable</a></b> (🥉19 ·  ⭐ 570 · 💤) - Generic drag-and-drop ordering for objects and tabular inlines in Django Admin. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/jazzband/django-admin-sortable">django-admin-sortable</a></b> (🥉20 ·  ⭐ 570 · 💤) - Generic drag-and-drop ordering for objects and tabular inlines in Django Admin. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/jazzband/django-admin-sortable) (👨‍💻 81 · 🔀 130 · 📦 760 · 📋 140 - 7% open · ⏱️ 13.03.2022):
 
 	```
 	git clone https://github.com/jazzband/django-admin-sortable
 	```
-- [PyPi](https://pypi.org/project/django-admin-sortable) (📥 56K / month):
+- [PyPi](https://pypi.org/project/django-admin-sortable) (📥 71K / month):
 	```
 	pip install django-admin-sortable
 	```
@@ -266,7 +266,7 @@ _Packages to replace or improve the default Django admin interface._
 	```
 	git clone https://github.com/trangpham/django-admin-confirm
 	```
-- [PyPi](https://pypi.org/project/django-admin-confirm) (📥 41K / month):
+- [PyPi](https://pypi.org/project/django-admin-confirm) (📥 38K / month):
 	```
 	pip install django-admin-confirm
 	```
@@ -277,14 +277,14 @@ _Packages to replace or improve the default Django admin interface._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/lukasvinclav/django-admin-numeric-filter">django-admin-numeric-filter</a></b> (🥇19 ·  ⭐ 81 · 💤) - Numeric filters for Django admin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/lukasvinclav/django-admin-numeric-filter">django-admin-numeric-filter</a></b> (🥇19 ·  ⭐ 82 · 💤) - Numeric filters for Django admin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/lukasvinclav/django-admin-numeric-filter) (👨‍💻 14 · 🔀 35 · 📦 210 · 📋 19 - 26% open · ⏱️ 16.02.2023):
 
 	```
 	git clone https://github.com/lukasvinclav/django-admin-numeric-filter
 	```
-- [PyPi](https://pypi.org/project/django-admin-numeric-filter) (📥 23K / month):
+- [PyPi](https://pypi.org/project/django-admin-numeric-filter) (📥 19K / month):
 	```
 	pip install django-admin-numeric-filter
 	```
@@ -297,45 +297,45 @@ _Packages to replace or improve the default Django admin interface._
 
 _Packages which add or help working with management commands._
 
-<details><summary><b><a href="https://github.com/django-extensions/django-extensions">django-extensions</a></b> (🥇37 ·  ⭐ 6.8K) - This is a repository for collecting global custom management extensions for the Django Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-extensions/django-extensions">django-extensions</a></b> (🥇38 ·  ⭐ 6.8K) - This is a repository for collecting global custom management extensions for the Django Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-extensions/django-extensions) (👨‍💻 610 · 🔀 1.1K · 📦 270K · 📋 930 - 19% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/django-extensions/django-extensions) (👨‍💻 610 · 🔀 1.1K · 📦 270K · 📋 930 - 19% open · ⏱️ 02.03.2026):
 
 	```
 	git clone https://github.com/django-extensions/django-extensions
 	```
-- [PyPi](https://pypi.org/project/django-extensions) (📥 10M / month):
+- [PyPi](https://pypi.org/project/django-extensions) (📥 12M / month):
 	```
 	pip install django-extensions
 	```
 </details>
-<details><summary><b><a href="https://github.com/Archmonger/django-dbbackup">django-dbbackup</a></b> (🥈31 ·  ⭐ 1.1K · 📈) - Backup and restore your Django database and media. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/Archmonger/django-dbbackup">django-dbbackup</a></b> (🥈24 ·  ⭐ 1.1K · 📉) - Backup and restore your Django database and media. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/Archmonger/django-dbbackup) (👨‍💻 82 · 🔀 200 · 📥 33 · 📦 2.6K · 📋 310 - 2% open · ⏱️ 19.02.2026):
+- [GitHub](https://github.com/Archmonger/django-dbbackup) (👨‍💻 82 · 🔀 200 · 📥 35 · 📦 2.6K · 📋 310 - 2% open · ⏱️ 19.02.2026):
 
 	```
 	git clone https://github.com/jazzband/django-dbbackup
 	```
-- [PyPi](https://pypi.org/project/django-dbbackup) (📥 220K / month):
+- [PyPi](https://pypi.org/project/django-dbbackup):
 	```
 	pip install django-dbbackup
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-commons/django-click">django-click</a></b> (🥉25 ·  ⭐ 300) - Write Django management command using the click CLI library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-commons/django-click">django-click</a></b> (🥉22 ·  ⭐ 300) - Write Django management command using the click CLI library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/django-commons/django-click) (👨‍💻 14 · 🔀 22 · 📦 360 · 📋 21 - 52% open · ⏱️ 10.01.2026):
 
 	```
 	git clone https://github.com/GaretJax/django-click
 	```
-- [PyPi](https://pypi.org/project/django-click) (📥 82K / month):
+- [PyPi](https://pypi.org/project/django-click) (📥 91K / month):
 	```
 	pip install django-click
 	```
 </details>
 <details><summary><b><a href="https://github.com/adamchainz/django-rich">django-rich</a></b> (🥉20 ·  ⭐ 150) - Extensions for using Rich with Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/adamchainz/django-rich) (👨‍💻 6 · 🔀 12 · 📦 220 · 📋 14 - 28% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/adamchainz/django-rich) (👨‍💻 6 · 🔀 12 · 📦 220 · 📋 14 - 28% open · ⏱️ 16.03.2026):
 
 	```
 	git clone https://github.com/adamchainz/django-rich
@@ -345,14 +345,14 @@ _Packages which add or help working with management commands._
 	pip install django-rich
 	```
 </details>
-<details><summary><b><a href="https://github.com/bckohan/django-typer">django-typer</a></b> (🥉14 · 🐣) - Use Typer (type hints) to define the interface for your Django management commands. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/bckohan/django-typer">django-typer</a></b> (🥉9 · 🐣) - Use Typer (type hints) to define the interface for your Django management commands. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/bckohan/django-typer) (👨‍💻 10 · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/bckohan/django-typer) (👨‍💻 12 · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/bckohan/django-typer
 	```
-- [PyPi](https://pypi.org/project/django-typer) (📥 80K / month):
+- [PyPi](https://pypi.org/project/django-typer):
 	```
 	pip install django-typer
 	```
@@ -363,28 +363,28 @@ _Packages which add or help working with management commands._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/noripyt/django-cachalot">django-cachalot</a></b> (🥇31 ·  ⭐ 1.4K) - No effort, no worry, maximum performance. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/Suor/django-cacheops">django-cacheops</a></b> (🥇30 ·  ⭐ 2.3K) - A slick ORM cache with automatic granular event-driven invalidation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/Suor/django-cacheops) (👨‍💻 73 · 🔀 220 · 📦 1.6K · 📋 350 - 5% open · ⏱️ 04.03.2026):
+
+	```
+	git clone https://github.com/Suor/django-cacheops
+	```
+- [PyPi](https://pypi.org/project/django-cacheops) (📥 500K / month):
+	```
+	pip install django-cacheops
+	```
+</details>
+<details><summary><b><a href="https://github.com/noripyt/django-cachalot">django-cachalot</a></b> (🥇30 ·  ⭐ 1.4K) - No effort, no worry, maximum performance. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/noripyt/django-cachalot) (👨‍💻 40 · 🔀 150 · 📦 1K · 📋 180 - 13% open · ⏱️ 28.01.2026):
 
 	```
 	git clone https://github.com/noripyt/django-cachalot
 	```
-- [PyPi](https://pypi.org/project/django-cachalot) (📥 180K / month):
+- [PyPi](https://pypi.org/project/django-cachalot) (📥 210K / month):
 	```
 	pip install django-cachalot
-	```
-</details>
-<details><summary><b><a href="https://github.com/Suor/django-cacheops">django-cacheops</a></b> (🥉29 ·  ⭐ 2.3K) - A slick ORM cache with automatic granular event-driven invalidation. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/Suor/django-cacheops) (👨‍💻 72 · 🔀 220 · 📦 1.6K · 📋 350 - 5% open · ⏱️ 15.10.2025):
-
-	```
-	git clone https://github.com/Suor/django-cacheops
-	```
-- [PyPi](https://pypi.org/project/django-cacheops) (📥 440K / month):
-	```
-	pip install django-cacheops
 	```
 </details>
 <br>
@@ -393,74 +393,74 @@ _Packages which add or help working with management commands._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/joke2k/django-environ">django-environ</a></b> (🥇38 ·  ⭐ 3.1K · 📈) - Django-environ allows you to utilize 12factor inspired environment variables to configure your Django application. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/joke2k/django-environ">django-environ</a></b> (🥇38 ·  ⭐ 3.2K) - Django-environ allows you to utilize 12factor inspired environment variables to configure your Django application. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/joke2k/django-environ) (👨‍💻 110 · 🔀 320 · 📥 190 · 📦 280K · 📋 270 - 19% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/joke2k/django-environ) (👨‍💻 110 · 🔀 320 · 📥 190 · 📦 280K · 📋 270 - 19% open · ⏱️ 25.03.2026):
 
 	```
 	git clone https://github.com/joke2k/django-environ
 	```
-- [PyPi](https://pypi.org/project/django-environ) (📥 5.4M / month):
+- [PyPi](https://pypi.org/project/django-environ) (📥 8.2M / month):
 	```
 	pip install django-environ
 	```
 </details>
 <details><summary><b><a href="https://github.com/jazzband/dj-database-url">dj-database-url</a></b> (🥈36 ·  ⭐ 1.6K) - Use Database URLs in your Django Application. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/dj-database-url) (👨‍💻 78 · 🔀 210 · 📦 310K · 📋 100 - 5% open · ⏱️ 18.02.2026):
+- [GitHub](https://github.com/jazzband/dj-database-url) (👨‍💻 78 · 🔀 210 · 📦 310K · 📋 100 - 5% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/jazzband/dj-database-url
 	```
-- [PyPi](https://pypi.org/project/dj-database-url) (📥 5M / month):
+- [PyPi](https://pypi.org/project/dj-database-url) (📥 5.9M / month):
 	```
 	pip install dj-database-url
 	```
 </details>
 <details><summary><b><a href="https://github.com/jazzband/django-constance">django-constance</a></b> (🥈33 ·  ⭐ 1.8K) - Dynamic Django settings. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/django-constance) (👨‍💻 160 · 🔀 300 · 📦 2.4K · 📋 320 - 7% open · ⏱️ 30.01.2026):
+- [GitHub](https://github.com/jazzband/django-constance) (👨‍💻 160 · 🔀 300 · 📦 2.5K · 📋 320 - 7% open · ⏱️ 17.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-constance
 	```
-- [PyPi](https://pypi.org/project/django-constance) (📥 840K / month):
+- [PyPi](https://pypi.org/project/django-constance) (📥 930K / month):
 	```
 	pip install django-constance
 	```
 </details>
-<details><summary><b><a href="https://github.com/jazzband/django-configurations">django-configurations</a></b> (🥉27 ·  ⭐ 1.1K · 💤) - A helper for organizing Django project settings by relying on well established programming patterns. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/jazzband/django-configurations">django-configurations</a></b> (🥉28 ·  ⭐ 1.1K · 💤) - A helper for organizing Django project settings by relying on well established programming patterns. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/jazzband/django-configurations) (👨‍💻 74 · 🔀 140 · 📦 3.4K · 📋 210 - 26% open · ⏱️ 18.11.2024):
 
 	```
 	git clone https://github.com/jazzband/django-configurations
 	```
-- [PyPi](https://pypi.org/project/django-configurations) (📥 390K / month):
+- [PyPi](https://pypi.org/project/django-configurations) (📥 550K / month):
 	```
 	pip install django-configurations
 	```
 </details>
 <details><summary><b><a href="https://github.com/wemake-services/django-split-settings">django-split-settings</a></b> (🥉26 ·  ⭐ 1.2K) - Organize Django settings into multiple files and directories. Easily override and modify settings. Use wildcards and.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/wemake-services/django-split-settings) (👨‍💻 28 · 🔀 71 · 📦 3.5K · 📋 48 - 10% open · ⏱️ 21.11.2025):
+- [GitHub](https://github.com/wemake-services/django-split-settings) (👨‍💻 28 · 🔀 72 · 📦 3.5K · 📋 48 - 10% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/wemake-services/django-split-settings
 	```
-- [PyPi](https://pypi.org/project/django-split-settings) (📥 270K / month):
+- [PyPi](https://pypi.org/project/django-split-settings) (📥 310K / month):
 	```
 	pip install django-split-settings
 	```
 </details>
-<details><summary><b><a href="https://github.com/fabiocaccamo/django-extra-settings">django-extra-settings</a></b> (🥉23 ·  ⭐ 610) - config and manage typed extra settings using just the django admin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/fabiocaccamo/django-extra-settings">django-extra-settings</a></b> (🥉23 ·  ⭐ 620) - config and manage typed extra settings using just the django admin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/fabiocaccamo/django-extra-settings) (👨‍💻 13 · 🔀 31 · 📦 120 · 📋 44 - 15% open · ⏱️ 03.01.2026):
+- [GitHub](https://github.com/fabiocaccamo/django-extra-settings) (👨‍💻 13 · 🔀 33 · 📦 120 · 📋 44 - 15% open · ⏱️ 03.01.2026):
 
 	```
 	git clone https://github.com/fabiocaccamo/django-extra-settings
 	```
-- [PyPi](https://pypi.org/project/django-extra-settings) (📥 58K / month):
+- [PyPi](https://pypi.org/project/django-extra-settings) (📥 80K / month):
 	```
 	pip install django-extra-settings
 	```
@@ -471,124 +471,136 @@ _Packages which add or help working with management commands._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/python-injector/injector">injector</a></b> (🥇30 ·  ⭐ 1.5K) - Python dependency injection framework, inspired by Guice. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/ets-labs/python-dependency-injector">Dependency Injector</a></b> (🥇36 ·  ⭐ 4.8K · 📈) - Dependency injection framework for Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/python-injector/injector) (👨‍💻 35 · 🔀 92 · 📦 3.1K · 📋 150 - 28% open · ⏱️ 09.01.2026):
-
-	```
-	git clone https://github.com/python-injector/injector
-	```
-- [PyPi](https://pypi.org/project/injector) (📥 2.8M / month):
-	```
-	pip install injector
-	```
-</details>
-<details><summary><b><a href="https://github.com/reagento/dishka">dishka</a></b> (🥇30 ·  ⭐ 1.1K) - Cute dependency injection (DI) framework for Python with agreeable API and everything you need. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/reagento/dishka) (👨‍💻 75 · 🔀 110 · 📦 720 · 📋 180 - 22% open · ⏱️ 28.02.2026):
-
-	```
-	git clone https://github.com/reagento/dishka
-	```
-- [PyPi](https://pypi.org/project/dishka) (📥 260K / month):
-	```
-	pip install dishka
-	```
-</details>
-<details><summary><b><a href="https://github.com/ets-labs/python-dependency-injector">Dependency Injector</a></b> (🥈28 ·  ⭐ 4.8K · 📉) - Dependency injection framework for Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/ets-labs/python-dependency-injector) (👨‍💻 41 · 🔀 330 · 📦 5.4K · 📋 640 - 31% open · ⏱️ 04.12.2025):
+- [GitHub](https://github.com/ets-labs/python-dependency-injector) (👨‍💻 45 · 🔀 330 · 📦 5.4K · 📋 640 - 31% open · ⏱️ 22.03.2026):
 
 	```
 	git clone https://github.com/ets-labs/python-dependency-injector
 	```
-- [PyPi](https://pypi.org/project/dependency-injector):
+- [PyPi](https://pypi.org/project/dependency-injector) (📥 6.3M / month):
 	```
 	pip install dependency-injector
 	```
 </details>
-<details><summary><b><a href="https://github.com/Lancetnik/FastDepends">FastDepends</a></b> (🥈27 ·  ⭐ 490) - FastDepends - FastAPI Dependency Injection system extracted from FastAPI and cleared of all HTTP logic. Async and sync.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/reagento/dishka">dishka</a></b> (🥇31 ·  ⭐ 1.1K) - Cute dependency injection (DI) framework for Python with agreeable API and everything you need. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Lancetnik/FastDepends) (👨‍💻 20 · 🔀 33 · 📦 730 · 📋 45 - 22% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/reagento/dishka) (👨‍💻 78 · 🔀 110 · 📦 730 · 📋 190 - 23% open · ⏱️ 29.03.2026):
+
+	```
+	git clone https://github.com/reagento/dishka
+	```
+- [PyPi](https://pypi.org/project/dishka) (📥 310K / month):
+	```
+	pip install dishka
+	```
+</details>
+<details><summary><b><a href="https://github.com/python-injector/injector">injector</a></b> (🥈30 ·  ⭐ 1.5K) - Python dependency injection framework, inspired by Guice. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/python-injector/injector) (👨‍💻 35 · 🔀 92 · 📦 3.1K · 📋 150 - 28% open · ⏱️ 30.03.2026):
+
+	```
+	git clone https://github.com/python-injector/injector
+	```
+- [PyPi](https://pypi.org/project/injector) (📥 3M / month):
+	```
+	pip install injector
+	```
+</details>
+<details><summary><b><a href="https://github.com/Lancetnik/FastDepends">FastDepends</a></b> (🥈27 ·  ⭐ 500) - FastDepends - FastAPI Dependency Injection system extracted from FastAPI and cleared of all HTTP logic. Async and sync.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/Lancetnik/FastDepends) (👨‍💻 20 · 🔀 34 · 📦 760 · 📋 45 - 22% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/lancetnik/FastDepends
 	```
-- [PyPi](https://pypi.org/project/fast-depends) (📥 890K / month):
+- [PyPi](https://pypi.org/project/fast-depends) (📥 1.2M / month):
 	```
 	pip install fast-depends
 	```
 </details>
 <details><summary><b><a href="https://github.com/hynek/svcs">svcs</a></b> (🥈26 ·  ⭐ 400) - A Flexible Service Locator for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/hynek/svcs) (👨‍💻 10 · 🔀 23 · 📦 420 · 📋 22 - 9% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/hynek/svcs) (👨‍💻 10 · 🔀 23 · 📦 460 · 📋 22 - 9% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/hynek/svcs
 	```
-- [PyPi](https://pypi.org/project/svcs) (📥 4.8M / month):
+- [PyPi](https://pypi.org/project/svcs) (📥 4.9M / month):
 	```
 	pip install svcs
 	```
 </details>
-<details><summary><b><a href="https://github.com/ivankorobkov/python-inject">python-inject</a></b> (🥈24 ·  ⭐ 770) - Python dependency injection. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/kodemore/kink">kink</a></b> (🥈24 ·  ⭐ 440) - Dependency injection container made for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ivankorobkov/python-inject) (👨‍💻 36 · 🔀 83 · 📦 950 · 📋 72 - 33% open · ⏱️ 05.01.2026):
-
-	```
-	git clone https://github.com/ivankorobkov/python-inject
-	```
-- [PyPi](https://pypi.org/project/inject) (📥 1M / month):
-	```
-	pip install inject
-	```
-</details>
-<details><summary><b><a href="https://github.com/maldoinc/wireup">wireup</a></b> (🥈23 ·  ⭐ 360) - Performant, concise, and easy-to-use dependency injection container for Python 3.8+. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/maldoinc/wireup) (👨‍💻 13 · 🔀 19 · 📦 27 · 📋 71 - 15% open · ⏱️ 27.02.2026):
-
-	```
-	git clone https://github.com/maldoinc/wireup
-	```
-- [PyPi](https://pypi.org/project/wireup) (📥 27K / month):
-	```
-	pip install wireup
-	```
-</details>
-<details><summary><b><a href="https://github.com/kodemore/kink">kink</a></b> (🥉22 ·  ⭐ 440) - Dependency injection container made for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/kodemore/kink) (👨‍💻 15 · 🔀 27 · 📦 270 · 📋 28 - 25% open · ⏱️ 18.10.2025):
+- [GitHub](https://github.com/kodemore/kink) (👨‍💻 15 · 🔀 27 · 📦 270 · 📋 28 - 25% open · ⏱️ 19.03.2026):
 
 	```
 	git clone https://github.com/kodemore/kink
 	```
-- [PyPi](https://pypi.org/project/kink) (📥 120K / month):
+- [PyPi](https://pypi.org/project/kink) (📥 140K / month):
 	```
 	pip install kink
 	```
 </details>
-<details><summary><b><a href="https://github.com/meadsteve/lagom">lagom</a></b> (🥉22 ·  ⭐ 340) - Autowiring dependency injection container for python 3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/maldoinc/wireup">wireup</a></b> (🥈24 ·  ⭐ 380) - Type-driven dependency injection for Python. Fail-fast validation, explicit lifetimes, native integrations for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/meadsteve/lagom) (👨‍💻 13 · 🔀 20 · 📦 490 · 📋 140 - 20% open · ⏱️ 28.07.2025):
+- [GitHub](https://github.com/maldoinc/wireup) (👨‍💻 14 · 🔀 22 · 📦 28 · 📋 76 - 13% open · ⏱️ 22.03.2026):
+
+	```
+	git clone https://github.com/maldoinc/wireup
+	```
+- [PyPi](https://pypi.org/project/wireup) (📥 29K / month):
+	```
+	pip install wireup
+	```
+</details>
+<details><summary><b><a href="https://github.com/ivankorobkov/python-inject">python-inject</a></b> (🥉23 ·  ⭐ 770) - Python dependency injection. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/ivankorobkov/python-inject) (👨‍💻 36 · 🔀 82 · 📦 960 · 📋 72 - 33% open · ⏱️ 05.01.2026):
+
+	```
+	git clone https://github.com/ivankorobkov/python-inject
+	```
+- [PyPi](https://pypi.org/project/inject) (📥 1.1M / month):
+	```
+	pip install inject
+	```
+</details>
+<details><summary><b><a href="https://github.com/meadsteve/lagom">lagom</a></b> (🥉22 ·  ⭐ 350) - Autowiring dependency injection container for python 3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/meadsteve/lagom) (👨‍💻 13 · 🔀 20 · 📦 500 · 📋 140 - 20% open · ⏱️ 28.07.2025):
 
 	```
 	git clone https://github.com/meadsteve/lagom
 	```
-- [PyPi](https://pypi.org/project/lagom) (📥 270K / month):
+- [PyPi](https://pypi.org/project/lagom) (📥 310K / month):
 	```
 	pip install lagom
 	```
 </details>
-<details><summary><b><a href="https://github.com/modern-python/that-depends">that-depends</a></b> (🥉21 ·  ⭐ 240) - Simple Dependency injection framework for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/Neoteroi/rodi">rodi</a></b> (🥉22 ·  ⭐ 240 · 📈) - Implementation of dependency injection for Python 3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/modern-python/that-depends) (👨‍💻 15 · 🔀 14 · 📥 250 · 📦 16 · 📋 76 - 5% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/Neoteroi/rodi) (👨‍💻 11 · 🔀 17 · 📦 320 · ⏱️ 08.03.2026):
 
 	```
-	git clone https://github.com/modern-python/that-depends
+	git clone https://github.com/Neoteroi/rodi
 	```
-- [PyPi](https://pypi.org/project/that-depends) (📥 36K / month):
+- [PyPi](https://pypi.org/project/rodi) (📥 54K / month):
 	```
-	pip install that-depends
+	pip install rodi
+	```
+</details>
+<details><summary><b><a href="https://github.com/bobthemighty/punq">punq</a></b> (🥉20 ·  ⭐ 420 · 📈) - An IoC container for Python 3.8+. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/bobthemighty/punq) (👨‍💻 12 · 🔀 20 · 📦 420 · 📋 47 - 31% open · ⏱️ 17.03.2026):
+
+	```
+	git clone https://github.com/bobthemighty/punq
+	```
+- [PyPi](https://pypi.org/project/punq) (📥 68K / month):
+	```
+	pip install punq
 	```
 </details>
 <details><summary><b><a href="https://github.com/adriangb/di">di</a></b> (🥉20 ·  ⭐ 340 · 💤) - Pythonic dependency injection. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -598,62 +610,50 @@ _Packages which add or help working with management commands._
 	```
 	git clone https://github.com/adriangb/di
 	```
-- [PyPi](https://pypi.org/project/di) (📥 26K / month):
+- [PyPi](https://pypi.org/project/di) (📥 32K / month):
 	```
 	pip install di
 	```
 </details>
-<details><summary><b><a href="https://github.com/modern-python/modern-di">modern-di</a></b> (🥉20 ·  ⭐ 49) - Powerful DI-framework with scopes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/modern-python/that-depends">that-depends</a></b> (🥉20 ·  ⭐ 240) - Simple Dependency injection framework for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/modern-python/modern-di) (👨‍💻 6 · 🔀 3 · 📦 6 · 📋 46 - 6% open · ⏱️ 23.02.2026):
+- [GitHub](https://github.com/modern-python/that-depends) (👨‍💻 15 · 🔀 14 · 📥 250 · 📦 16 · 📋 76 - 5% open · ⏱️ 25.02.2026):
 
 	```
-	git clone https://github.com/modern-python/modern-di
+	git clone https://github.com/modern-python/that-depends
 	```
-- [PyPi](https://pypi.org/project/modern-di) (📥 8.3K / month):
+- [PyPi](https://pypi.org/project/that-depends) (📥 39K / month):
 	```
-	pip install modern-di
+	pip install that-depends
 	```
 </details>
-<details><summary><b><a href="https://github.com/Neoteroi/rodi">rodi</a></b> (🥉19 ·  ⭐ 230) - Implementation of dependency injection for Python 3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/illuin-tech/opyoid">opyoid</a></b> (🥉19 ·  ⭐ 76) - Dependency injection library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Neoteroi/rodi) (👨‍💻 10 · 🔀 17 · 📦 320 · 📋 22 - 18% open · ⏱️ 12.04.2025):
-
-	```
-	git clone https://github.com/Neoteroi/rodi
-	```
-- [PyPi](https://pypi.org/project/rodi) (📥 53K / month):
-	```
-	pip install rodi
-	```
-</details>
-<details><summary><b><a href="https://github.com/illuin-tech/opyoid">opyoid</a></b> (🥉18 ·  ⭐ 76) - Dependency injection library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/illuin-tech/opyoid) (👨‍💻 6 · 🔀 6 · 📦 30 · ⏱️ 07.01.2026):
+- [GitHub](https://github.com/illuin-tech/opyoid) (👨‍💻 6 · 🔀 6 · 📦 30 · ⏱️ 26.03.2026):
 
 	```
 	git clone https://github.com/illuin-tech/opyoid
 	```
-- [PyPi](https://pypi.org/project/opyoid) (📥 5.9K / month):
+- [PyPi](https://pypi.org/project/opyoid) (📥 7.9K / month):
 	```
 	pip install opyoid
 	```
 </details>
-<details><summary><b><a href="https://github.com/bobthemighty/punq">punq</a></b> (🥉16 ·  ⭐ 420 · 📉) - An IoC container for Python 3.8+. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/modern-python/modern-di">modern-di</a></b> (🥉19 ·  ⭐ 50) - Powerful DI-framework with scopes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/bobthemighty/punq) (👨‍💻 12 · 🔀 19 · 📋 47 - 31% open · ⏱️ 22.02.2026):
+- [GitHub](https://github.com/modern-python/modern-di) (👨‍💻 6 · 🔀 4 · 📦 6 · 📋 46 - 2% open · ⏱️ 22.03.2026):
 
 	```
-	git clone https://github.com/bobthemighty/punq
+	git clone https://github.com/modern-python/modern-di
 	```
-- [PyPi](https://pypi.org/project/punq) (📥 80K / month):
+- [PyPi](https://pypi.org/project/modern-di) (📥 4.7K / month):
 	```
-	pip install punq
+	pip install modern-di
 	```
 </details>
 <details><summary><b><a href="https://github.com/roo-oliv/injectable">injectable</a></b> (🥉16 ·  ⭐ 120 · 💤) - Python Dependency Injection for Humans. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/roo-oliv/injectable) (👨‍💻 6 · 🔀 11 · 📦 35 · 📋 21 - 23% open · ⏱️ 05.08.2024):
+- [GitHub](https://github.com/roo-oliv/injectable) (👨‍💻 6 · 🔀 11 · 📦 41 · 📋 21 - 23% open · ⏱️ 05.08.2024):
 
 	```
 	git clone https://github.com/roo-oliv/injectable
@@ -663,14 +663,14 @@ _Packages which add or help working with management commands._
 	pip install injectable
 	```
 </details>
-<details><summary><b><a href="https://github.com/blubber/django_injector">django_injector</a></b> (🥉10 ·  ⭐ 53 · 💤) - Dependency injection in Django. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="https://github.com/blubber/django_injector">django_injector</a></b> (🥉7 ·  ⭐ 53 · 💤) - Dependency injection in Django. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
 - [GitHub](https://github.com/blubber/django_injector) (👨‍💻 7 · 🔀 7 · ⏱️ 09.04.2024):
 
 	```
 	git clone https://github.com/blubber/django_injector
 	```
-- [PyPi](https://pypi.org/project/django_injector) (📥 3.7K / month):
+- [PyPi](https://pypi.org/project/django_injector):
 	```
 	pip install django_injector
 	```
@@ -687,12 +687,12 @@ _Packages which add or help working with management commands._
 
 <details><summary><b><a href="https://github.com/django-commons/django-debug-toolbar">django-debug-toolbar</a></b> (🥇40 ·  ⭐ 8.4K) - A configurable set of panels that display various debug information about the current request/response. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/django-commons/django-debug-toolbar) (👨‍💻 320 · 🔀 970 · 📥 360 · 📦 110K · 📋 1K - 6% open · ⏱️ 20.02.2026):
+- [GitHub](https://github.com/django-commons/django-debug-toolbar) (👨‍💻 320 · 🔀 970 · 📥 360 · 📦 110K · 📋 1K - 6% open · ⏱️ 23.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-debug-toolbar
 	```
-- [PyPi](https://pypi.org/project/django-debug-toolbar) (📥 6.9M / month):
+- [PyPi](https://pypi.org/project/django-debug-toolbar) (📥 7.6M / month):
 	```
 	pip install django-debug-toolbar
 	```
@@ -705,24 +705,24 @@ _Packages which add or help working with management commands._
 
 <details><summary><b><a href="https://github.com/tach-org/tach">tach</a></b> (🥇29 ·  ⭐ 2.7K) - A Python tool to visualize + enforce dependencies, using modular architecture Open source Installable via pip Able to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/tach-org/tach) (👨‍💻 28 · 🔀 81 · 📦 110 · 📋 170 - 25% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/tach-org/tach) (👨‍💻 28 · 🔀 85 · 📦 130 · 📋 170 - 25% open · ⏱️ 24.03.2026):
 
 	```
 	git clone https://github.com/gauge-sh/tach
 	```
-- [PyPi](https://pypi.org/project/tach) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/tach) (📥 1.8M / month):
 	```
 	pip install tach
 	```
 </details>
-<details><summary><b><a href="https://github.com/adamchainz/django-browser-reload">django-browser-reload</a></b> (🥈24 ·  ⭐ 650) - Automatically reload your browser in development. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/adamchainz/django-browser-reload">django-browser-reload</a></b> (🥈19 ·  ⭐ 660) - Automatically reload your browser in development. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/adamchainz/django-browser-reload) (👨‍💻 7 · 🔀 33 · 📦 6.9K · 📋 44 - 34% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/adamchainz/django-browser-reload) (👨‍💻 7 · 🔀 33 · 📦 7K · 📋 44 - 34% open · ⏱️ 16.03.2026):
 
 	```
 	git clone https://github.com/adamchainz/django-browser-reload
 	```
-- [PyPi](https://pypi.org/project/django-browser-reload) (📥 400K / month):
+- [PyPi](https://pypi.org/project/django-browser-reload):
 	```
 	pip install django-browser-reload
 	```
@@ -734,19 +734,19 @@ _Packages which add or help working with management commands._
 	```
 	git clone https://github.com/boxed/django-fastdev
 	```
-- [PyPi](https://pypi.org/project/django-fastdev) (📥 11K / month):
+- [PyPi](https://pypi.org/project/django-fastdev) (📥 21K / month):
 	```
 	pip install django-fastdev
 	```
 </details>
 <details><summary><b><a href="https://github.com/adamchainz/django-harlequin">django-harlequin</a></b> (🥉12 ·  ⭐ 84) - Launch Harlequin, the SQL IDE for your Terminal, with your Django database configuration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/adamchainz/django-harlequin) (👨‍💻 5 · 🔀 4 · 📦 8 · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/adamchainz/django-harlequin) (👨‍💻 5 · 🔀 4 · 📦 8 · ⏱️ 16.03.2026):
 
 	```
 	git clone https://github.com/adamchainz/django-harlequin
 	```
-- [PyPi](https://pypi.org/project/django-harlequin) (📥 3.2K / month):
+- [PyPi](https://pypi.org/project/django-harlequin) (📥 2.9K / month):
 	```
 	pip install django-harlequin
 	```
@@ -759,7 +759,7 @@ _Packages which add or help working with management commands._
 
 <details><summary><b><a href="https://github.com/garden-io/garden">Garden</a></b> (🥇31 ·  ⭐ 3.6K) - Automation for Kubernetes development and testing. Spin up production-like environments for development, testing, and.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/garden-io/garden) (👨‍💻 120 · 🔀 290 · 📥 5M · 📦 3 · 📋 1.7K - 12% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/garden-io/garden) (👨‍💻 120 · 🔀 290 · 📥 5.3M · 📦 3 · 📋 1.7K - 12% open · ⏱️ 27.02.2026):
 
 	```
 	git clone https://github.com/garden-io/garden
@@ -783,24 +783,24 @@ _Packages which add or help working with management commands._
 
 <details><summary><b><a href="https://github.com/typeddjango/django-stubs">django-stubs</a></b> (🥇38 ·  ⭐ 1.9K) - PEP-484 stubs for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/typeddjango/django-stubs) (👨‍💻 330 · 🔀 450 · 📦 14K · 📋 860 - 19% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/typeddjango/django-stubs) (👨‍💻 330 · 🔀 460 · 📦 15K · 📋 870 - 17% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/typeddjango/django-stubs
 	```
-- [PyPi](https://pypi.org/project/django-stubs) (📥 6M / month):
+- [PyPi](https://pypi.org/project/django-stubs) (📥 7M / month):
 	```
 	pip install django-stubs
 	```
 </details>
 <details><summary><b><a href="https://github.com/typeddjango/djangorestframework-stubs">djangorestframework-stubs</a></b> (🥉32 ·  ⭐ 530) - PEP-484 stubs for django-rest-framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/typeddjango/djangorestframework-stubs) (👨‍💻 90 · 🔀 120 · 📦 4.2K · 📋 160 - 32% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/typeddjango/djangorestframework-stubs) (👨‍💻 90 · 🔀 120 · 📦 4.2K · 📋 160 - 32% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/typeddjango/djangorestframework-stubs
 	```
-- [PyPi](https://pypi.org/project/djangorestframework-stubs) (📥 3.4M / month):
+- [PyPi](https://pypi.org/project/djangorestframework-stubs) (📥 4M / month):
 	```
 	pip install djangorestframework-stubs
 	```
@@ -815,48 +815,48 @@ _Packages which improve logging and debugging._
 
 <details><summary><b><a href="https://github.com/Delgan/loguru">loguru</a></b> (🥇38 ·  ⭐ 24K) - Python logging made (stupidly) simple. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Delgan/loguru) (👨‍💻 72 · 🔀 760 · 📦 150K · 📋 1.1K - 20% open · ⏱️ 22.02.2026):
+- [GitHub](https://github.com/Delgan/loguru) (👨‍💻 73 · 🔀 770 · 📦 150K · 📋 1.2K - 20% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/Delgan/loguru
 	```
-- [PyPi](https://pypi.org/project/loguru) (📥 61M / month):
+- [PyPi](https://pypi.org/project/loguru) (📥 68M / month):
 	```
 	pip install loguru
 	```
 </details>
-<details><summary><b><a href="https://github.com/hynek/structlog">structlog</a></b> (🥈36 ·  ⭐ 4.6K) - Simple, powerful, and fast logging for Python. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/hynek/structlog">structlog</a></b> (🥈35 ·  ⭐ 4.7K) - Simple, powerful, and fast logging for Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/hynek/structlog) (👨‍💻 140 · 🔀 270 · 📦 30K · 📋 390 - 9% open · ⏱️ 23.02.2026):
+- [GitHub](https://github.com/hynek/structlog) (👨‍💻 140 · 🔀 270 · 📦 31K · 📋 390 - 8% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/hynek/structlog
 	```
-- [PyPi](https://pypi.org/project/structlog) (📥 58M / month):
+- [PyPi](https://pypi.org/project/structlog) (📥 68M / month):
 	```
 	pip install structlog
 	```
 </details>
-<details><summary><b><a href="https://github.com/jrobichaud/django-structlog">django-structlog</a></b> (🥉28 ·  ⭐ 510) - Structured Logging for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/jrobichaud/django-structlog">django-structlog</a></b> (🥉27 ·  ⭐ 520) - Structured Logging for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jrobichaud/django-structlog) (👨‍💻 26 · 🔀 39 · 📦 1K · 📋 73 - 1% open · ⏱️ 26.01.2026):
+- [GitHub](https://github.com/jrobichaud/django-structlog) (👨‍💻 26 · 🔀 39 · 📦 1.1K · 📋 73 - 1% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/jrobichaud/django-structlog
 	```
-- [PyPi](https://pypi.org/project/django-structlog) (📥 2M / month):
+- [PyPi](https://pypi.org/project/django-structlog) (📥 2.3M / month):
 	```
 	pip install django-structlog
 	```
 </details>
 <details><summary><b><a href="https://github.com/snok/django-guid">django-guid</a></b> (🥉24 ·  ⭐ 480) - Inject an ID into every log message from a Django request. ASGI compatible, integrates with Sentry, and works with.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/snok/django-guid) (👨‍💻 15 · 🔀 30 · 📦 320 · 📋 33 - 21% open · ⏱️ 22.07.2025):
+- [GitHub](https://github.com/snok/django-guid) (👨‍💻 15 · 🔀 30 · 📦 330 · 📋 33 - 21% open · ⏱️ 22.07.2025):
 
 	```
 	git clone https://github.com/snok/django-guid
 	```
-- [PyPi](https://pypi.org/project/django-guid) (📥 190K / month):
+- [PyPi](https://pypi.org/project/django-guid) (📥 210K / month):
 	```
 	pip install django-guid
 	```
@@ -871,33 +871,33 @@ _Packages which improve logging and debugging._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/pydantic/logfire">logfire</a></b> (🥇36 ·  ⭐ 4K) - AI observability platform for production LLM and agent systems. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/pydantic/logfire">logfire</a></b> (🥇35 ·  ⭐ 4.1K) - AI observability platform for production LLM and agent systems. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pydantic/logfire) (👨‍💻 91 · 🔀 210 · 📦 2.3K · 📋 540 - 32% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/pydantic/logfire) (👨‍💻 94 · 🔀 220 · 📦 2.5K · 📋 550 - 32% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/pydantic/logfire
 	```
-- [PyPi](https://pypi.org/project/logfire) (📥 6.3M / month):
+- [PyPi](https://pypi.org/project/logfire) (📥 20M / month):
 	```
 	pip install logfire
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-commons/django-prometheus">django-prometheus</a></b> (🥈29 ·  ⭐ 1.6K) - Export Django monitoring metrics for Prometheus.io. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/django-commons/django-prometheus">django-prometheus</a></b> (🥈30 ·  ⭐ 1.6K) - Export Django monitoring metrics for Prometheus.io. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/django-commons/django-prometheus) (👨‍💻 63 · 🔀 250 · 📦 4.4K · 📋 170 - 43% open · ⏱️ 23.12.2025):
+- [GitHub](https://github.com/django-commons/django-prometheus) (👨‍💻 65 · 🔀 250 · 📦 4.5K · 📋 170 - 43% open · ⏱️ 05.03.2026):
 
 	```
 	git clone https://github.com/korfuri/django-prometheus
 	```
-- [PyPi](https://pypi.org/project/django-prometheus) (📥 2.7M / month):
+- [PyPi](https://pypi.org/project/django-prometheus) (📥 3M / month):
 	```
 	pip install django-prometheus
 	```
 </details>
 <details><summary><b><a href="https://github.com/highlight/highlight">highlight</a></b> (🥉24 ·  ⭐ 9.2K) - highlight.io: The open source, full-stack monitoring platform. Error monitoring, session replay, logging, distributed.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/highlight/highlight) (👨‍💻 85 · 🔀 480 · 📦 430 · 📋 2.8K - 9% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/highlight/highlight) (👨‍💻 85 · 🔀 500 · 📦 430 · 📋 2.8K - 9% open · ⏱️ 06.03.2026):
 
 	```
 	git clone https://github.com/highlight/highlight
@@ -905,7 +905,7 @@ _Packages which improve logging and debugging._
 </details>
 <details><summary><b><a href="https://github.com/Checkmk/checkmk">CheckMK</a></b> (🥉24 ·  ⭐ 2.2K) - Checkmk - Best-in-class infrastructure & application monitoring. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/Checkmk/checkmk) (👨‍💻 400 · 🔀 520 · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/Checkmk/checkmk) (👨‍💻 400 · 🔀 520 · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/Checkmk/checkmk
@@ -941,45 +941,45 @@ _Packages which improve logging and debugging._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/pennersr/django-allauth">django-allauth</a></b> (🥇39 ·  ⭐ 10K) - Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/pennersr/django-allauth">django-allauth</a></b> (🥇41 ·  ⭐ 10K · 📈) - Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pennersr/django-allauth) (👨‍💻 800 · 🔀 3K · 📦 270K · 📋 2.4K - 0% open · ⏱️ 13.02.2026):
+- [GitHub](https://github.com/pennersr/django-allauth) (👨‍💻 800 · 🔀 3K · 📦 270K · 📋 2.4K - 0% open · ⏱️ 09.03.2026):
 
 	```
 	git clone https://github.com/pennersr/django-allauth
 	```
-- [PyPi](https://pypi.org/project/django-allauth) (📥 2.8M / month):
+- [PyPi](https://pypi.org/project/django-allauth) (📥 3.3M / month):
 	```
 	pip install django-allauth
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-guardian/django-guardian">django-guardian</a></b> (🥇34 ·  ⭐ 3.9K) - Per object permissions for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/django-oauth/django-oauth-toolkit">django-oauth-toolkit</a></b> (🥇35 ·  ⭐ 3.3K) - OAuth2 goodies for the Djangonauts!. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/django-guardian/django-guardian) (👨‍💻 180 · 🔀 560 · 📦 7.7K · 📋 500 - 5% open · ⏱️ 24.02.2026):
-
-	```
-	git clone https://github.com/django-guardian/django-guardian
-	```
-- [PyPi](https://pypi.org/project/django-guardian) (📥 720K / month):
-	```
-	pip install django-guardian
-	```
-</details>
-<details><summary><b><a href="https://github.com/django-oauth/django-oauth-toolkit">django-oauth-toolkit</a></b> (🥇34 ·  ⭐ 3.3K) - OAuth2 goodies for the Djangonauts!. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/django-oauth/django-oauth-toolkit) (👨‍💻 280 · 🔀 790 · 📦 12K · 📋 890 - 13% open · ⏱️ 25.01.2026):
+- [GitHub](https://github.com/django-oauth/django-oauth-toolkit) (👨‍💻 280 · 🔀 800 · 📦 12K · 📋 890 - 14% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-oauth-toolkit
 	```
-- [PyPi](https://pypi.org/project/django-oauth-toolkit) (📥 3.3M / month):
+- [PyPi](https://pypi.org/project/django-oauth-toolkit) (📥 4.3M / month):
 	```
 	pip install django-oauth-toolkit
 	```
 </details>
+<details><summary><b><a href="https://github.com/django-guardian/django-guardian">django-guardian</a></b> (🥈34 ·  ⭐ 3.9K) - Per object permissions for Django. <code>❗Unlicensed</code></summary>
+
+- [GitHub](https://github.com/django-guardian/django-guardian) (👨‍💻 180 · 🔀 560 · 📦 7.7K · 📋 500 - 4% open · ⏱️ 31.03.2026):
+
+	```
+	git clone https://github.com/django-guardian/django-guardian
+	```
+- [PyPi](https://pypi.org/project/django-guardian) (📥 820K / month):
+	```
+	pip install django-guardian
+	```
+</details>
 <details><summary><b><a href="https://github.com/python-social-auth/social-app-django">social-app-django</a></b> (🥈32 ·  ⭐ 2.1K) - Python Social Auth - Application - Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/python-social-auth/social-app-django) (👨‍💻 340 · 🔀 380 · 📦 52K · 📋 270 - 9% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/python-social-auth/social-app-django) (👨‍💻 340 · 🔀 380 · 📦 52K · 📋 270 - 9% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/python-social-auth/social-app-django
@@ -991,79 +991,55 @@ _Packages which improve logging and debugging._
 </details>
 <details><summary><b><a href="https://github.com/jazzband/django-two-factor-auth">django-two-factor-auth</a></b> (🥈31 ·  ⭐ 1.9K) - Complete Two-Factor Authentication for Django providing the easiest integration into most Django projects. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/django-two-factor-auth) (👨‍💻 110 · 🔀 440 · 📦 2.5K · 📋 390 - 22% open · ⏱️ 07.01.2026):
+- [GitHub](https://github.com/jazzband/django-two-factor-auth) (👨‍💻 110 · 🔀 430 · 📦 2.5K · 📋 390 - 22% open · ⏱️ 02.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-two-factor-auth
 	```
-- [PyPi](https://pypi.org/project/django-two-factor-auth) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/django-two-factor-auth) (📥 1.7M / month):
 	```
 	pip install django-two-factor-auth
 	```
 </details>
-<details><summary><b><a href="https://github.com/jsocol/django-ratelimit">django-ratelimit</a></b> (🥈27 ·  ⭐ 1.1K · 💤) - Cache-based rate-limiting for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/bennylope/django-organizations">django-organizations</a></b> (🥈28 ·  ⭐ 1.4K) - Multi-user accounts for Django projects. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/jsocol/django-ratelimit) (👨‍💻 51 · 🔀 180 · 📦 4.7K · 📋 150 - 17% open · ⏱️ 05.12.2023):
-
-	```
-	git clone https://github.com/jsocol/django-ratelimit
-	```
-- [PyPi](https://pypi.org/project/django-ratelimit) (📥 2.9M / month):
-	```
-	pip install django-ratelimit
-	```
-</details>
-<details><summary><b><a href="https://github.com/django-cas-ng/django-cas-ng">django-cas-ng</a></b> (🥈27 ·  ⭐ 400) - Django CAS 1.0/2.0/3.0 client authentication library, supporting Django 4.2+ and Python 3.8+. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/django-cas-ng/django-cas-ng) (👨‍💻 90 · 🔀 160 · 📥 780 · 📦 640 · 📋 160 - 1% open · ⏱️ 07.01.2026):
-
-	```
-	git clone https://github.com/django-cas-ng/django-cas-ng
-	```
-- [PyPi](https://pypi.org/project/django-cas-ng) (📥 42K / month):
-	```
-	pip install django-cas-ng
-	```
-</details>
-<details><summary><b><a href="https://github.com/bennylope/django-organizations">django-organizations</a></b> (🥉26 ·  ⭐ 1.4K) - Multi-user accounts for Django projects. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
-
-- [GitHub](https://github.com/bennylope/django-organizations) (👨‍💻 51 · 🔀 210 · 📦 320 · 📋 160 - 10% open · ⏱️ 04.12.2025):
+- [GitHub](https://github.com/bennylope/django-organizations) (👨‍💻 51 · 🔀 220 · 📦 320 · 📋 160 - 11% open · ⏱️ 08.03.2026):
 
 	```
 	git clone https://github.com/bennylope/django-organizations
 	```
-- [PyPi](https://pypi.org/project/django-organizations) (📥 72K / month):
+- [PyPi](https://pypi.org/project/django-organizations) (📥 70K / month):
 	```
 	pip install django-organizations
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-otp/django-otp">django-otp</a></b> (🥉26 ·  ⭐ 620) - A pluggable framework for adding two-factor authentication to Django using one-time passwords. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code></summary>
+<details><summary><b><a href="https://github.com/jsocol/django-ratelimit">django-ratelimit</a></b> (🥈28 ·  ⭐ 1.1K · 💤) - Cache-based rate-limiting for Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/django-otp/django-otp) (👨‍💻 54 · 🔀 120 · 📦 4.6K · 📋 89 - 13% open · ⏱️ 07.01.2026):
+- [GitHub](https://github.com/jsocol/django-ratelimit) (👨‍💻 51 · 🔀 190 · 📦 4.7K · 📋 150 - 18% open · ⏱️ 05.12.2023):
 
 	```
-	git clone https://github.com/django-otp/django-otp
+	git clone https://github.com/jsocol/django-ratelimit
 	```
-- [PyPi](https://pypi.org/project/django-otp) (📥 2.6M / month):
+- [PyPi](https://pypi.org/project/django-ratelimit) (📥 3.6M / month):
 	```
-	pip install django-otp
+	pip install django-ratelimit
 	```
 </details>
-<details><summary><b><a href="https://github.com/juanifioren/django-oidc-provider">django-oidc-provider</a></b> (🥉26 ·  ⭐ 450 · 📉) - OpenID Connect and OAuth2 provider implementation for the Django framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/juanifioren/django-oidc-provider">django-oidc-provider</a></b> (🥉26 ·  ⭐ 450) - OpenID Connect and OAuth2 provider implementation for the Django framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/juanifioren/django-oidc-provider) (👨‍💻 76 · 🔀 220 · 📦 460 · 📋 210 - 24% open · ⏱️ 23.09.2025):
 
 	```
 	git clone https://github.com/juanifioren/django-oidc-provider
 	```
-- [PyPi](https://pypi.org/project/django-oidc-provider) (📥 27K / month):
+- [PyPi](https://pypi.org/project/django-oidc-provider) (📥 56K / month):
 	```
 	pip install django-oidc-provider
 	```
 </details>
 <details><summary><b><a href="https://github.com/snok/django-auth-adfs">django-auth-adfs</a></b> (🥉26 ·  ⭐ 300) - A Django authentication backend for Microsoft ADFS and AzureAD. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/snok/django-auth-adfs) (👨‍💻 50 · 🔀 100 · 📦 180 · 📋 220 - 16% open · ⏱️ 08.01.2026):
+- [GitHub](https://github.com/snok/django-auth-adfs) (👨‍💻 50 · 🔀 110 · 📦 190 · 📋 220 - 16% open · ⏱️ 08.01.2026):
 
 	```
 	git clone https://github.com/snok/django-auth-adfs
@@ -1073,14 +1049,26 @@ _Packages which improve logging and debugging._
 	pip install django-auth-adfs
 	```
 </details>
-<details><summary><b><a href="https://github.com/valohai/django-allauth-2fa">django-allauth-2fa</a></b> (🥉22 ·  ⭐ 220) - Two-factor authentication for Django Allauth. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/django-cas-ng/django-cas-ng">django-cas-ng</a></b> (🥉25 ·  ⭐ 400) - Django CAS 1.0/2.0/3.0 client authentication library, supporting Django 4.2+ and Python 3.8+. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/django-cas-ng/django-cas-ng) (👨‍💻 90 · 🔀 160 · 📥 790 · 📦 650 · 📋 160 - 2% open · ⏱️ 07.01.2026):
+
+	```
+	git clone https://github.com/django-cas-ng/django-cas-ng
+	```
+- [PyPi](https://pypi.org/project/django-cas-ng) (📥 56K / month):
+	```
+	pip install django-cas-ng
+	```
+</details>
+<details><summary><b><a href="https://github.com/valohai/django-allauth-2fa">django-allauth-2fa</a></b> (🥉21 ·  ⭐ 220) - Two-factor authentication for Django Allauth. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/valohai/django-allauth-2fa) (👨‍💻 34 · 🔀 52 · 📥 30 · 📦 250 · 📋 74 - 14% open · ⏱️ 11.08.2025):
 
 	```
 	git clone https://github.com/valohai/django-allauth-2fa
 	```
-- [PyPi](https://pypi.org/project/django-allauth-2fa) (📥 43K / month):
+- [PyPi](https://pypi.org/project/django-allauth-2fa) (📥 54K / month):
 	```
 	pip install django-allauth-2fa
 	```
@@ -1092,9 +1080,21 @@ _Packages which improve logging and debugging._
 	```
 	git clone https://github.com/caffeinehit/django-oauth2-provider
 	```
-- [PyPi](https://pypi.org/project/django-oauth2-provider) (📥 8.5K / month):
+- [PyPi](https://pypi.org/project/django-oauth2-provider) (📥 8.6K / month):
 	```
 	pip install django-oauth2-provider
+	```
+</details>
+<details><summary><b><a href="https://github.com/django-otp/django-otp">django-otp</a></b> (🥉19 ·  ⭐ 620 · 📉) - A pluggable framework for adding two-factor authentication to Django using one-time passwords. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code></summary>
+
+- [GitHub](https://github.com/django-otp/django-otp) (👨‍💻 54 · 🔀 120 · 📦 4.6K · 📋 89 - 13% open · ⏱️ 07.01.2026):
+
+	```
+	git clone https://github.com/django-otp/django-otp
+	```
+- [PyPi](https://pypi.org/project/django-otp):
+	```
+	pip install django-otp
 	```
 </details>
 <details><summary><b><a href="https://github.com/idlesign/django-oauthost">django-oauthost</a></b> (🥉6 ·  ⭐ 25 · 💤) - Reusable application for Django, introducing OAuth2 server functionality. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
@@ -1104,7 +1104,7 @@ _Packages which improve logging and debugging._
 	```
 	git clone https://github.com/idlesign/django-oauthost
 	```
-- [PyPi](https://pypi.org/project/django-oauthost) (📥 65 / month):
+- [PyPi](https://pypi.org/project/django-oauthost) (📥 58 / month):
 	```
 	pip install django-oauthost
 	```
@@ -1112,8 +1112,8 @@ _Packages which improve logging and debugging._
 <details><summary>Show 3 hidden projects...</summary>
 
 - <b><a href="https://github.com/dimagi/django-prbac">django-prbac</a></b> (🥉16 ·  ⭐ 150) -  <code>❗Unlicensed</code>
-- <b><a href="https://github.com/jrd/django-oauth2-authcodeflow">django-oauth2-authcodeflow</a></b> (🥉11 ·  ⭐ 17) - Authenticate with any OpenId Connect/Oauth2 provider through authorization code flow. PKCE is also supported. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/dropseed/django-oauth-login">django-oauth-login</a></b> (🥉9 ·  ⭐ 17 · 💤) - A minimal app that adds OAuth login support to your Django project. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/jrd/django-oauth2-authcodeflow">django-oauth2-authcodeflow</a></b> (🥉8 ·  ⭐ 17) - Authenticate with any OpenId Connect/Oauth2 provider through authorization code flow. PKCE is also supported. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 <br>
 
@@ -1128,7 +1128,7 @@ _Packages which improve logging and debugging._
 	```
 	git clone https://github.com/dfunckt/django-rules
 	```
-- [PyPi](https://pypi.org/project/django-rules) (📥 350 / month):
+- [PyPi](https://pypi.org/project/django-rules) (📥 300 / month):
 	```
 	pip install django-rules
 	```
@@ -1141,62 +1141,62 @@ _Packages which improve logging and debugging._
 
 <details><summary><b><a href="https://github.com/celery/celery">celery</a></b> (🥇45 ·  ⭐ 28K) - Distributed Task Queue (development branch). <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/celery/celery) (👨‍💻 1.5K · 🔀 4.8K · 📦 180K · 📋 5.2K - 12% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/celery/celery) (👨‍💻 1.5K · 🔀 4.9K · 📦 190K · 📋 5.2K - 12% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/celery/celery
 	```
-- [PyPi](https://pypi.org/project/celery) (📥 41M / month):
+- [PyPi](https://pypi.org/project/celery) (📥 53M / month):
 	```
 	pip install celery
 	```
 </details>
 <details><summary><b><a href="https://github.com/rq/rq">rq</a></b> (🥈38 ·  ⭐ 11K) - Simple job queues for Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/rq/rq) (👨‍💻 350 · 🔀 1.4K · 📦 21K · 📋 1.2K - 18% open · ⏱️ 22.02.2026):
+- [GitHub](https://github.com/rq/rq) (👨‍💻 350 · 🔀 1.4K · 📦 21K · 📋 1.2K - 18% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/rq/rq
 	```
-- [PyPi](https://pypi.org/project/rq) (📥 6.5M / month):
+- [PyPi](https://pypi.org/project/rq) (📥 5.8M / month):
 	```
 	pip install rq
 	```
 </details>
-<details><summary><b><a href="https://github.com/Bogdanp/dramatiq">dramatiq</a></b> (🥈34 ·  ⭐ 5.2K) - A fast and reliable background task processing library for Python 3. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
-
-- [GitHub](https://github.com/Bogdanp/dramatiq) (👨‍💻 130 · 🔀 350 · 📥 57 · 📦 1.7K · 📋 440 - 9% open · ⏱️ 17.02.2026):
-
-	```
-	git clone https://github.com/Bogdanp/dramatiq
-	```
-- [PyPi](https://pypi.org/project/dramatiq) (📥 1.2M / month):
-	```
-	pip install dramatiq
-	```
-</details>
 <details><summary><b><a href="https://github.com/rq/django-rq">django-rq</a></b> (🥈34 ·  ⭐ 1.9K) - A simple app that provides django integration for RQ (Redis Queue). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/rq/django-rq) (👨‍💻 140 · 🔀 290 · 📦 4.3K · 📋 380 - 26% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/rq/django-rq) (👨‍💻 140 · 🔀 290 · 📦 4.3K · 📋 380 - 26% open · ⏱️ 21.03.2026):
 
 	```
 	git clone https://github.com/rq/django-rq
 	```
-- [PyPi](https://pypi.org/project/django-rq) (📥 890K / month):
+- [PyPi](https://pypi.org/project/django-rq) (📥 820K / month):
 	```
 	pip install django-rq
 	```
 </details>
 <details><summary><b><a href="https://github.com/celery/django-celery-beat">django-celery-beat</a></b> (🥈34 ·  ⭐ 1.9K) - Celery Periodic Tasks backed by the Django ORM. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/celery/django-celery-beat) (👨‍💻 140 · 🔀 470 · 📥 16 · 📦 29K · 📋 470 - 24% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/celery/django-celery-beat) (👨‍💻 140 · 🔀 470 · 📥 16 · 📦 29K · 📋 470 - 23% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/celery/django-celery-beat
 	```
-- [PyPi](https://pypi.org/project/django-celery-beat) (📥 5.3M / month):
+- [PyPi](https://pypi.org/project/django-celery-beat) (📥 5.4M / month):
 	```
 	pip install django-celery-beat
+	```
+</details>
+<details><summary><b><a href="https://github.com/Bogdanp/dramatiq">dramatiq</a></b> (🥉33 ·  ⭐ 5.2K) - A fast and reliable background task processing library for Python 3. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
+
+- [GitHub](https://github.com/Bogdanp/dramatiq) (👨‍💻 130 · 🔀 350 · 📥 57 · 📦 1.7K · 📋 440 - 9% open · ⏱️ 19.03.2026):
+
+	```
+	git clone https://github.com/Bogdanp/dramatiq
+	```
+- [PyPi](https://pypi.org/project/dramatiq) (📥 1.1M / month):
+	```
+	pip install dramatiq
 	```
 </details>
 <details><summary><b><a href="https://github.com/Koed00/django-q">django-q</a></b> (🥉30 ·  ⭐ 1.9K · 💤) - A multiprocessing distributed task queue for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1206,7 +1206,7 @@ _Packages which improve logging and debugging._
 	```
 	git clone https://github.com/Koed00/django-q
 	```
-- [PyPi](https://pypi.org/project/django-q) (📥 60K / month):
+- [PyPi](https://pypi.org/project/django-q) (📥 64K / month):
 	```
 	pip install django-q
 	```
@@ -1219,14 +1219,14 @@ _Packages which improve logging and debugging._
 
 _Packages to implement Finite State Machines (e.g. to implement workflows)._
 
-<details><summary><b><a href="https://github.com/pytransitions/transitions">transitions</a></b> (🥇32 ·  ⭐ 6.4K) - A lightweight, object-oriented finite state machine implementation in Python with many extensions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/pytransitions/transitions">transitions</a></b> (🥇32 ·  ⭐ 6.5K) - A lightweight, object-oriented finite state machine implementation in Python with many extensions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pytransitions/transitions) (👨‍💻 81 · 🔀 540 · 📦 4.3K · 📋 470 - 2% open · ⏱️ 09.09.2025):
+- [GitHub](https://github.com/pytransitions/transitions) (👨‍💻 81 · 🔀 550 · 📦 4.3K · 📋 470 - 2% open · ⏱️ 09.09.2025):
 
 	```
 	git clone https://github.com/pytransitions/transitions
 	```
-- [PyPi](https://pypi.org/project/transitions) (📥 2.5M / month):
+- [PyPi](https://pypi.org/project/transitions) (📥 2.6M / month):
 	```
 	pip install transitions
 	```
@@ -1238,43 +1238,43 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 	```
 	git clone https://github.com/jazzband/django-fsm-log
 	```
-- [PyPi](https://pypi.org/project/django-fsm-log) (📥 98K / month):
+- [PyPi](https://pypi.org/project/django-fsm-log) (📥 120K / month):
 	```
 	pip install django-fsm-log
 	```
 </details>
-<details><summary><b><a href="https://github.com/viewflow/django-fsm">django-fsm</a></b> (🥈25 ·  ⭐ 2.4K) - Django friendly finite state machine support. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/viewflow/django-fsm">django-fsm</a></b> (🥈25 ·  ⭐ 2.3K) - Django friendly finite state machine support. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/viewflow/django-fsm) (👨‍💻 70 · 🔀 280 · 📋 160 - 0% open · ⏱️ 07.10.2025):
 
 	```
 	git clone https://github.com/viewflow/django-fsm
 	```
-- [PyPi](https://pypi.org/project/django-fsm) (📥 600K / month):
+- [PyPi](https://pypi.org/project/django-fsm) (📥 590K / month):
 	```
 	pip install django-fsm
 	```
 </details>
-<details><summary><b><a href="https://github.com/viewflow/viewflow">viewflow</a></b> (🥉22 ·  ⭐ 2.9K) - Reusable workflow library for Django. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/viewflow/viewflow">viewflow</a></b> (🥉21 ·  ⭐ 2.9K) - Reusable workflow library for Django. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
 - [GitHub](https://github.com/viewflow/viewflow) (👨‍💻 2 · 🔀 410 · 📦 370 · 📋 370 - 5% open · ⏱️ 28.01.2026):
 
 	```
 	git clone https://github.com/viewflow/viewflow
 	```
-- [PyPi](https://pypi.org/project/viewflow) (📥 230 / month):
+- [PyPi](https://pypi.org/project/viewflow) (📥 280 / month):
 	```
 	pip install viewflow
 	```
 </details>
 <details><summary><b><a href="https://github.com/gadventures/django-fsm-admin">django-fsm-admin</a></b> (🥉18 ·  ⭐ 200 · 💤) - Mixin and template tags to integrate django-fsm transitions into the django admin. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/gadventures/django-fsm-admin) (👨‍💻 33 · 🔀 93 · 📦 390 · 📋 39 - 48% open · ⏱️ 25.10.2022):
+- [GitHub](https://github.com/gadventures/django-fsm-admin) (👨‍💻 33 · 🔀 93 · 📦 390 · 📋 40 - 50% open · ⏱️ 25.10.2022):
 
 	```
 	git clone https://github.com/gadventures/django-fsm-admin
 	```
-- [PyPi](https://pypi.org/project/django-fsm-admin) (📥 20K / month):
+- [PyPi](https://pypi.org/project/django-fsm-admin) (📥 25K / month):
 	```
 	pip install django-fsm-admin
 	```
@@ -1290,33 +1290,33 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/encode/django-rest-framework">django-rest-framework</a></b> (🥇42 ·  ⭐ 30K) - Web APIs for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/encode/django-rest-framework">django-rest-framework</a></b> (🥇37 ·  ⭐ 30K) - Web APIs for Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/encode/django-rest-framework) (👨‍💻 1.5K · 🔀 6.9K · 📦 850K · 📋 3.9K - 1% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/encode/django-rest-framework) (👨‍💻 1.5K · 🔀 6.9K · 📥 10 · 📦 850K · 📋 3.9K - 0% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/encode/django-rest-framework
 	```
-- [PyPi](https://pypi.org/project/django-rest-framework) (📥 120K / month):
+- [PyPi](https://pypi.org/project/django-rest-framework):
 	```
 	pip install django-rest-framework
 	```
 </details>
 <details><summary><b><a href="https://github.com/jazzband/djangorestframework-simplejwt">djangorestframework-simplejwt</a></b> (🥈27 ·  ⭐ 4.3K) - A JSON Web Token authentication plugin for the Django REST Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/djangorestframework-simplejwt) (👨‍💻 140 · 🔀 650 · 📋 520 - 20% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/jazzband/djangorestframework-simplejwt) (👨‍💻 140 · 🔀 650 · 📋 520 - 21% open · ⏱️ 23.03.2026):
 
 	```
 	git clone https://github.com/jazzband/djangorestframework-simplejwt
 	```
-- [PyPi](https://pypi.org/project/djangorestframework-simplejwt) (📥 5.9M / month):
+- [PyPi](https://pypi.org/project/djangorestframework-simplejwt) (📥 6.2M / month):
 	```
 	pip install djangorestframework-simplejwt
 	```
 </details>
 <details><summary><b><a href="https://github.com/anexia-it/django-rest-passwordreset">django-rest-passwordreset</a></b> (🥈27 ·  ⭐ 440) - An extension of django rest framework, providing a configurable password reset strategy. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/anexia-it/django-rest-passwordreset) (👨‍💻 40 · 🔀 140 · 📦 4.4K · 📋 110 - 24% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/anexia-it/django-rest-passwordreset) (👨‍💻 40 · 🔀 140 · 📦 4.4K · 📋 110 - 23% open · ⏱️ 25.02.2026):
 
 	```
 	git clone https://github.com/anexia-it/django-rest-passwordreset
@@ -1328,12 +1328,12 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 </details>
 <details><summary><b><a href="https://github.com/yezyilomo/django-restql">django-restql</a></b> (🥉22 ·  ⭐ 630) - Turn your API made with Django REST Framework(DRF) into a GraphQL like API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/yezyilomo/django-restql) (👨‍💻 6 · 🔀 43 · 📦 330 · 📋 110 - 21% open · ⏱️ 13.08.2025):
+- [GitHub](https://github.com/yezyilomo/django-restql) (👨‍💻 6 · 🔀 43 · 📦 340 · 📋 110 - 21% open · ⏱️ 13.08.2025):
 
 	```
 	git clone https://github.com/yezyilomo/django-restql
 	```
-- [PyPi](https://pypi.org/project/django-restql) (📥 44K / month):
+- [PyPi](https://pypi.org/project/django-restql) (📥 49K / month):
 	```
 	pip install django-restql
 	```
@@ -1356,14 +1356,14 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/vitalik/django-ninja">django-ninja</a></b> (🥇31 ·  ⭐ 8.9K) - Fast, Async-ready, Openapi, type hints based framework for building APIs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/vitalik/django-ninja">django-ninja</a></b> (🥇31 ·  ⭐ 9K) - Fast, Async-ready, Openapi, type hints based framework for building APIs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/vitalik/django-ninja) (👨‍💻 180 · 🔀 550 · 📋 1K - 13% open · ⏱️ 23.01.2026):
+- [GitHub](https://github.com/vitalik/django-ninja) (👨‍💻 180 · 🔀 560 · 📋 1K - 13% open · ⏱️ 18.03.2026):
 
 	```
 	git clone https://github.com/vitalik/django-ninja
 	```
-- [PyPi](https://pypi.org/project/django-ninja) (📥 1.4M / month):
+- [PyPi](https://pypi.org/project/django-ninja) (📥 1.8M / month):
 	```
 	pip install django-ninja
 	```
@@ -1380,19 +1380,19 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 	pip install django-ninja-jwt
 	```
 </details>
-<details><summary><b><a href="https://github.com/eadwinCode/django-ninja-extra">django-ninja-extra</a></b> (🥈23 ·  ⭐ 560) - Django Ninja Extra - Class-Based Utility and more for Django Ninja(Fast Django REST framework). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/eadwinCode/django-ninja-extra">django-ninja-extra</a></b> (🥈23 ·  ⭐ 580) - Django Ninja Extra - Class-Based Utility and more for Django Ninja(Fast Django REST framework). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/eadwinCode/django-ninja-extra) (👨‍💻 31 · 🔀 54 · 📋 110 - 17% open · ⏱️ 20.02.2026):
+- [GitHub](https://github.com/eadwinCode/django-ninja-extra) (👨‍💻 35 · 🔀 57 · 📋 120 - 19% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/eadwinCode/django-ninja-extra
 	```
-- [PyPi](https://pypi.org/project/django-ninja-extra) (📥 250K / month):
+- [PyPi](https://pypi.org/project/django-ninja-extra) (📥 280K / month):
 	```
 	pip install django-ninja-extra
 	```
 </details>
-<details><summary><b><a href="https://github.com/mawassk/django-ninja-apikey">django-ninja-apikey</a></b> (🥉12 ·  ⭐ 44 · 💤) - Easy to use API key authentication for Django Ninja REST Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/mawassk/django-ninja-apikey">django-ninja-apikey</a></b> (🥉12 ·  ⭐ 45 · 💤) - Easy to use API key authentication for Django Ninja REST Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/mawassk/django-ninja-apikey) (🔀 11 · 📦 7 · 📋 3 - 66% open · ⏱️ 27.08.2021):
 
@@ -1407,7 +1407,7 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 <details><summary>Show 2 hidden projects...</summary>
 
 - <b><a href="https://github.com/eadwinCode/django-ninja-passwordreset">django-ninja-passwordreset</a></b> (🥉14 ·  ⭐ 6 · 💤) - An extension of django rest framework, providing a configurable password reset strategy. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/mugartec/django-ninja-auth">django-ninja-auth</a></b> (🥉6 ·  ⭐ 34 · 💤) -  <code><a href="https://tldrlegal.com/search?q=WTFPL">❗️WTFPL</a></code>
+- <b><a href="https://github.com/mugartec/django-ninja-auth">django-ninja-auth</a></b> (🥉6 ·  ⭐ 33 · 💤) -  <code><a href="https://tldrlegal.com/search?q=WTFPL">❗️WTFPL</a></code>
 </details>
 <br>
 
@@ -1417,48 +1417,48 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 
 <details><summary><b><a href="https://github.com/pydantic/pydantic">pydantic</a></b> (🥇46 ·  ⭐ 27K) - Data validation using Python type hints. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pydantic/pydantic) (👨‍💻 740 · 🔀 2.4K · 📦 960K · 📋 5.5K - 9% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/pydantic/pydantic) (👨‍💻 750 · 🔀 2.5K · 📦 970K · 📋 5.6K - 9% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/pydantic/pydantic
 	```
-- [PyPi](https://pypi.org/project/pydantic) (📥 630M / month):
+- [PyPi](https://pypi.org/project/pydantic) (📥 730M / month):
 	```
 	pip install pydantic
 	```
 </details>
 <details><summary><b><a href="https://github.com/jordaneremieff/djantic">djantic</a></b> (🥈20 ·  ⭐ 470 · 💤) - Pydantic model support for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jordaneremieff/djantic) (👨‍💻 4 · 🔀 34 · 📦 86 · 📋 41 - 31% open · ⏱️ 13.02.2023):
+- [GitHub](https://github.com/jordaneremieff/djantic) (👨‍💻 4 · 🔀 34 · 📦 87 · 📋 41 - 31% open · ⏱️ 13.02.2023):
 
 	```
 	git clone https://github.com/jordaneremieff/djantic
 	```
-- [PyPi](https://pypi.org/project/djantic) (📥 8.4K / month):
+- [PyPi](https://pypi.org/project/djantic) (📥 11K / month):
 	```
 	pip install djantic
 	```
 </details>
-<details><summary><b><a href="https://github.com/yezz123/pyngo">pyngo</a></b> (🥉17 ·  ⭐ 89) - Pydantic model support for Django & Django-Rest-Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/yezz123/pyngo">pyngo</a></b> (🥉18 ·  ⭐ 89) - Pydantic model support for Django & Django-Rest-Framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/yezz123/pyngo) (👨‍💻 8 · 🔀 8 · 📦 30 · ⏱️ 08.09.2025):
+- [GitHub](https://github.com/yezz123/pyngo) (👨‍💻 8 · 🔀 8 · 📦 30 · ⏱️ 19.03.2026):
 
 	```
 	git clone https://github.com/yezz123/pyngo
 	```
-- [PyPi](https://pypi.org/project/pyngo) (📥 23K / month):
+- [PyPi](https://pypi.org/project/pyngo) (📥 24K / month):
 	```
 	pip install pyngo
 	```
 </details>
-<details><summary><b><a href="https://github.com/jonathan-s/djantic2">djantic2</a></b> (🥉16 ·  ⭐ 93) - Pydantic model support for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/jonathan-s/djantic2">djantic2</a></b> (🥉16 ·  ⭐ 92) - Pydantic model support for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jonathan-s/djantic2) (👨‍💻 9 · 🔀 11 · 📦 5 · 📋 16 - 37% open · ⏱️ 27.05.2025):
+- [GitHub](https://github.com/jonathan-s/djantic2) (👨‍💻 9 · 🔀 11 · 📦 5 · 📋 17 - 41% open · ⏱️ 27.05.2025):
 
 	```
 	git clone https://github.com/jonathan-s/djantic2
 	```
-- [PyPi](https://pypi.org/project/djantic) (📥 8.4K / month):
+- [PyPi](https://pypi.org/project/djantic) (📥 11K / month):
 	```
 	pip install djantic
 	```
@@ -1476,7 +1476,7 @@ _Packages to implement Finite State Machines (e.g. to implement workflows)._
 	```
 	git clone https://github.com/chrisdev/django-pandas
 	```
-- [PyPi](https://pypi.org/project/django-pandas) (📥 180K / month):
+- [PyPi](https://pypi.org/project/django-pandas) (📥 190K / month):
 	```
 	pip install django-pandas
 	```
@@ -1491,24 +1491,24 @@ _Packages to implement GraphQL API._
 
 <details><summary><b><a href="https://github.com/graphql-python/graphene">graphene</a></b> (🥇37 ·  ⭐ 8.2K · 💤) - GraphQL framework for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/graphql-python/graphene) (👨‍💻 210 · 🔀 800 · 📦 30K · 📋 1K - 9% open · ⏱️ 09.11.2024):
+- [GitHub](https://github.com/graphql-python/graphene) (👨‍💻 210 · 🔀 810 · 📦 31K · 📋 1K - 9% open · ⏱️ 09.11.2024):
 
 	```
 	git clone https://github.com/graphql-python/graphene
 	```
-- [PyPi](https://pypi.org/project/graphene) (📥 29M / month):
+- [PyPi](https://pypi.org/project/graphene) (📥 32M / month):
 	```
 	pip install graphene
 	```
 </details>
-<details><summary><b><a href="https://github.com/mirumee/ariadne">ariadne</a></b> (🥈35 ·  ⭐ 2.3K) - Python library for implementing GraphQL servers using schema-first approach. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/mirumee/ariadne">ariadne</a></b> (🥇37 ·  ⭐ 2.3K) - Python library for implementing GraphQL servers using schema-first approach. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/mirumee/ariadne) (👨‍💻 87 · 🔀 190 · 📥 150 · 📦 2K · 📋 330 - 10% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/mirumee/ariadne) (👨‍💻 87 · 🔀 190 · 📥 160 · 📦 2K · 📋 330 - 8% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/mirumee/ariadne
 	```
-- [PyPi](https://pypi.org/project/ariadne) (📥 2.1M / month):
+- [PyPi](https://pypi.org/project/ariadne) (📥 3.4M / month):
 	```
 	pip install ariadne
 	```
@@ -1520,55 +1520,55 @@ _Packages to implement GraphQL API._
 	```
 	git clone https://github.com/graphql-python/graphene-django
 	```
-- [PyPi](https://pypi.org/project/graphene-django) (📥 1.1M / month):
+- [PyPi](https://pypi.org/project/graphene-django) (📥 1.2M / month):
 	```
 	pip install graphene-django
 	```
 </details>
-<details><summary><b><a href="https://github.com/flavors/django-graphql-jwt">django-graphql-jwt</a></b> (🥉28 ·  ⭐ 830 · 💤) - JSON Web Token (JWT) authentication for Graphene Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/flavors/django-graphql-jwt">django-graphql-jwt</a></b> (🥉28 ·  ⭐ 820 · 💤) - JSON Web Token (JWT) authentication for Graphene Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/flavors/django-graphql-jwt) (👨‍💻 26 · 🔀 150 · 📦 5.6K · 📋 230 - 26% open · ⏱️ 04.08.2023):
 
 	```
 	git clone https://github.com/flavors/django-graphql-jwt
 	```
-- [PyPi](https://pypi.org/project/django-graphql-jwt) (📥 160K / month):
+- [PyPi](https://pypi.org/project/django-graphql-jwt) (📥 180K / month):
 	```
 	pip install django-graphql-jwt
 	```
 </details>
 <details><summary><b><a href="https://github.com/strawberry-graphql/strawberry">strawberry</a></b> (🥉27 ·  ⭐ 4.6K) - A GraphQL library for Python that leverages type annotations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/strawberry-graphql/strawberry) (👨‍💻 310 · 🔀 600 · 📥 600 · 📋 1.2K - 32% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/strawberry-graphql/strawberry) (👨‍💻 310 · 🔀 610 · 📥 600 · 📋 1.2K - 32% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/strawberry-graphql/strawberry
 	```
-- [PyPi](https://pypi.org/project/strawberry) (📥 1K / month):
+- [PyPi](https://pypi.org/project/strawberry):
 	```
 	pip install strawberry
 	```
 </details>
-<details><summary><b><a href="https://github.com/strawberry-graphql/strawberry-django">strawberry-graphql-django</a></b> (🥉26 ·  ⭐ 490) - Strawberry GraphQL Django extension. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/strawberry-graphql/strawberry-django">strawberry-graphql-django</a></b> (🥉19 ·  ⭐ 490 · 📉) - Strawberry GraphQL Django extension. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/strawberry-graphql/strawberry-django) (👨‍💻 110 · 🔀 150 · 📥 30 · 📋 400 - 21% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/strawberry-graphql/strawberry-django) (👨‍💻 110 · 🔀 150 · 📥 46 · 📋 410 - 21% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/strawberry-graphql/strawberry-graphql-django
 	```
-- [PyPi](https://pypi.org/project/strawberry-graphql-django) (📥 1.2M / month):
+- [PyPi](https://pypi.org/project/strawberry-graphql-django):
 	```
 	pip install strawberry-graphql-django
 	```
 </details>
-<details><summary><b><a href="https://github.com/PedroBern/django-graphql-auth">django-graphql-auth</a></b> (🥉20 ·  ⭐ 330 · 💤) - Django registration and authentication with GraphQL. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/PedroBern/django-graphql-auth">django-graphql-auth</a></b> (🥉19 ·  ⭐ 330 · 💤) - Django registration and authentication with GraphQL. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/PedroBern/django-graphql-auth) (👨‍💻 16 · 🔀 100 · 📦 750 · 📋 100 - 58% open · ⏱️ 17.06.2022):
 
 	```
 	git clone https://github.com/PedroBern/django-graphql-auth
 	```
-- [PyPi](https://pypi.org/project/django-graphql-auth) (📥 9.2K / month):
+- [PyPi](https://pypi.org/project/django-graphql-auth) (📥 7.9K / month):
 	```
 	pip install django-graphql-auth
 	```
@@ -1580,7 +1580,7 @@ _Packages to implement GraphQL API._
 	```
 	git clone https://github.com/mirumee/ariadne-django
 	```
-- [PyPi](https://pypi.org/project/ariadne-django) (📥 17K / month):
+- [PyPi](https://pypi.org/project/ariadne-django) (📥 19K / month):
 	```
 	pip install ariadne-django
 	```
@@ -1598,7 +1598,7 @@ _Packages to implement GraphQL API._
 	```
 	git clone https://github.com/django-waffle/django-waffle
 	```
-- [PyPi](https://pypi.org/project/django-waffle) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/django-waffle) (📥 1.4M / month):
 	```
 	pip install django-waffle
 	```
@@ -1618,7 +1618,7 @@ _Packages which add application layer statistic functionality._
 	```
 	git clone https://github.com/pennersr/django-trackstats
 	```
-- [PyPi](https://pypi.org/project/django-trackstats) (📥 1.7K / month):
+- [PyPi](https://pypi.org/project/django-trackstats) (📥 2.8K / month):
 	```
 	pip install django-trackstats
 	```
@@ -1631,62 +1631,62 @@ _Packages which add application layer statistic functionality._
 
 <details><summary><b><a href="https://github.com/pytest-dev/pytest-django">pytest-django</a></b> (🥇36 ·  ⭐ 1.5K) - A Django plugin for pytest. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/pytest-dev/pytest-django) (👨‍💻 160 · 🔀 340 · 📦 96K · 📋 570 - 28% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/pytest-dev/pytest-django) (👨‍💻 160 · 🔀 350 · 📦 97K · 📋 570 - 28% open · ⏱️ 09.03.2026):
 
 	```
 	git clone https://github.com/pytest-dev/pytest-django
 	```
-- [PyPi](https://pypi.org/project/pytest-django) (📥 12M / month):
+- [PyPi](https://pypi.org/project/pytest-django) (📥 19M / month):
 	```
 	pip install pytest-django
 	```
 </details>
-<details><summary><b><a href="https://github.com/wemake-services/django-test-migrations">django-test-migrations</a></b> (🥈26 ·  ⭐ 570) - Test django schema and data migrations, including migrations order and best practices. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/wemake-services/django-test-migrations">django-test-migrations</a></b> (🥈28 ·  ⭐ 570) - Test django schema and data migrations, including migrations order and best practices. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/wemake-services/django-test-migrations) (👨‍💻 20 · 🔀 33 · 📦 1K · 📋 68 - 20% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/wemake-services/django-test-migrations) (👨‍💻 21 · 🔀 33 · 📦 1.1K · 📋 68 - 20% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/wemake-services/django-test-migrations
 	```
-- [PyPi](https://pypi.org/project/django-test-migrations) (📥 440K / month):
+- [PyPi](https://pypi.org/project/django-test-migrations) (📥 470K / month):
 	```
 	pip install django-test-migrations
 	```
 </details>
-<details><summary><b><a href="https://github.com/revsys/django-test-plus">django-test-plus</a></b> (🥉25 ·  ⭐ 640) - Useful additions to Djangos default TestCase. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/revsys/django-test-plus) (👨‍💻 36 · 🔀 62 · 📦 3.5K · 📋 60 - 10% open · ⏱️ 19.12.2025):
-
-	```
-	git clone https://github.com/revsys/django-test-plus
-	```
-- [PyPi](https://pypi.org/project/django-test-plus) (📥 130K / month):
-	```
-	pip install django-test-plus
-	```
-</details>
-<details><summary><b><a href="https://github.com/FactoryBoy/factory_boy">factory_boy</a></b> (🥉24 ·  ⭐ 3.8K) - A test fixtures replacement for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/FactoryBoy/factory_boy">factory_boy</a></b> (🥉25 ·  ⭐ 3.8K) - A test fixtures replacement for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/FactoryBoy/factory_boy) (👨‍💻 130 · 🔀 400 · 📋 600 - 26% open · ⏱️ 14.12.2025):
 
 	```
 	git clone https://github.com/FactoryBoy/factory_boy
 	```
-- [PyPi](https://pypi.org/project/factory_boy) (📥 16M / month):
+- [PyPi](https://pypi.org/project/factory_boy) (📥 25M / month):
 	```
 	pip install factory_boy
 	```
 </details>
-<details><summary><b><a href="https://github.com/model-bakers/model_bakery">model_bakery</a></b> (🥉22 ·  ⭐ 970) - Object factory for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/model-bakers/model_bakery">model_bakery</a></b> (🥉23 ·  ⭐ 980) - Object factory for Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/model-bakers/model_bakery) (👨‍💻 65 · 🔀 100 · 📋 160 - 10% open · ⏱️ 13.02.2026):
+- [GitHub](https://github.com/model-bakers/model_bakery) (👨‍💻 66 · 🔀 100 · 📋 160 - 9% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/model-bakers/model_bakery
 	```
-- [PyPi](https://pypi.org/project/model_bakery) (📥 1.5M / month):
+- [PyPi](https://pypi.org/project/model_bakery) (📥 1.9M / month):
 	```
 	pip install model_bakery
+	```
+</details>
+<details><summary><b><a href="https://github.com/revsys/django-test-plus">django-test-plus</a></b> (🥉23 ·  ⭐ 640) - Useful additions to Djangos default TestCase. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/revsys/django-test-plus) (👨‍💻 37 · 🔀 62 · 📦 3.5K · 📋 60 - 10% open · ⏱️ 19.12.2025):
+
+	```
+	git clone https://github.com/revsys/django-test-plus
+	```
+- [PyPi](https://pypi.org/project/django-test-plus) (📥 120K / month):
+	```
+	pip install django-test-plus
 	```
 </details>
 <br>
@@ -1695,33 +1695,33 @@ _Packages which add application layer statistic functionality._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/zyskarch/pytestarch">PyTestArch</a></b> (🥇18 ·  ⭐ 150) - Test framework for software architecture based on imports between modules. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/zyskarch/pytestarch">PyTestArch</a></b> (🥇19 ·  ⭐ 150) - Test framework for software architecture based on imports between modules. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/zyskarch/pytestarch) (👨‍💻 11 · 🔀 11 · 📋 49 - 20% open · ⏱️ 23.12.2025):
+- [GitHub](https://github.com/zyskarch/pytestarch) (👨‍💻 11 · 🔀 10 · 📋 49 - 18% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/zyskarch/pytestarch
 	```
-- [PyPi](https://pypi.org/project/pytestarch) (📥 120K / month):
+- [PyPi](https://pypi.org/project/pytestarch) (📥 140K / month):
 	```
 	pip install pytestarch
 	```
 </details>
 <details><summary><b><a href="https://github.com/jwbargsten/pytest-archon">pytest-archon</a></b> (🥈15 ·  ⭐ 78) - Rule your architecture like a real developer. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/jwbargsten/pytest-archon) (👨‍💻 3 · 🔀 2 · 📦 49 · 📋 9 - 22% open · ⏱️ 19.09.2025):
+- [GitHub](https://github.com/jwbargsten/pytest-archon) (👨‍💻 3 · 🔀 2 · 📦 50 · 📋 9 - 22% open · ⏱️ 19.09.2025):
 
 	```
 	git clone https://github.com/jwbargsten/pytest-archon
 	```
-- [PyPi](https://pypi.org/project/pytest-archon) (📥 110K / month):
+- [PyPi](https://pypi.org/project/pytest-archon) (📥 68K / month):
 	```
 	pip install pytest-archon
 	```
 </details>
 <details><summary>Show 2 hidden projects...</summary>
 
-- <b><a href="https://github.com/nwilbert/pytest-arch">pytest-arch</a></b> (🥉5 ·  ⭐ 14 · 💤) - A pythonic derivative of ArchUnit, in the form of a pytest plugin. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/nwilbert/pytest-arch">pytest-arch</a></b> (🥉5 ·  ⭐ 15 · 💤) - A pythonic derivative of ArchUnit, in the form of a pytest plugin. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/pcah/pca-archunit">pca-archunit</a></b> (🥉3 ·  ⭐ 1 · 💤) - A DSL & analysis library for testing architecture of your application. Part of the python-clean-architecture project. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 <br>
@@ -1730,26 +1730,26 @@ _Packages which add application layer statistic functionality._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/astral-sh/ruff">ruff</a></b> (🥇47 ·  ⭐ 46K) - An extremely fast Python linter and code formatter, written in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/astral-sh/ruff">ruff</a></b> (🥇48 ·  ⭐ 47K) - An extremely fast Python linter and code formatter, written in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/astral-sh/ruff) (👨‍💻 820 · 🔀 1.8K · 📥 4.1M · 📦 160K · 📋 7.8K - 21% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/astral-sh/ruff) (👨‍💻 840 · 🔀 2K · 📥 4.4M · 📦 170K · 📋 7.9K - 20% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/astral-sh/ruff
 	```
-- [PyPi](https://pypi.org/project/ruff) (📥 150M / month):
+- [PyPi](https://pypi.org/project/ruff) (📥 180M / month):
 	```
 	pip install ruff
 	```
 </details>
-<details><summary><b><a href="https://github.com/fpgmaas/deptry">deptry</a></b> (🥉33 ·  ⭐ 1.3K) - Find unused, missing and transitive dependencies in a Python project. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/osprey-oss/deptry">deptry</a></b> (🥉33 ·  ⭐ 1.3K) - Find unused, missing and transitive dependencies in a Python project. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/fpgmaas/deptry) (👨‍💻 14 · 🔀 36 · 📦 2.1K · 📋 200 - 19% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/osprey-oss/deptry) (👨‍💻 15 · 🔀 37 · 📦 2.3K · 📋 200 - 19% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/fpgmaas/deptry
 	```
-- [PyPi](https://pypi.org/project/deptry) (📥 4.8M / month):
+- [PyPi](https://pypi.org/project/deptry) (📥 5.7M / month):
 	```
 	pip install deptry
 	```
@@ -1760,14 +1760,14 @@ _Packages which add application layer statistic functionality._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/aboutcode-org/vulnerablecode">vulnerablecode</a></b> (🥇24 ·  ⭐ 650) - A free and open vulnerabilities database and the packages they impact. And the tools to aggregate and correlate these.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/aboutcode-org/vulnerablecode">vulnerablecode</a></b> (🥇25 ·  ⭐ 660) - A free and open vulnerabilities database and the packages they impact. And the tools to aggregate and correlate these.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/aboutcode-org/vulnerablecode) (👨‍💻 54 · 🔀 280 · 📥 470 · 📋 1.2K - 53% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/aboutcode-org/vulnerablecode) (👨‍💻 54 · 🔀 300 · 📥 480 · 📋 1.2K - 53% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/aboutcode-org/vulnerablecode
 	```
-- [PyPi](https://pypi.org/project/vulnerablecode) (📥 560 / month):
+- [PyPi](https://pypi.org/project/vulnerablecode) (📥 370 / month):
 	```
 	pip install vulnerablecode
 	```
@@ -1780,38 +1780,38 @@ _Packages which add application layer statistic functionality._
 
 _Content Management Systems which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/wagtail/wagtail">wagtail</a></b> (🥇43 ·  ⭐ 20K) - A Django content management system focused on flexibility and user experience. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/django-cms/django-cms">django-cms</a></b> (🥇39 ·  ⭐ 11K) - The easy-to-use and developer-friendly enterprise CMS powered by Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/wagtail/wagtail) (👨‍💻 1.1K · 🔀 4.4K · 📦 12K · 📋 5.5K - 15% open · ⏱️ 27.02.2026):
-
-	```
-	git clone https://github.com/wagtail/wagtail
-	```
-- [PyPi](https://pypi.org/project/wagtail) (📥 600K / month):
-	```
-	pip install wagtail
-	```
-</details>
-<details><summary><b><a href="https://github.com/django-cms/django-cms">django-cms</a></b> (🥉39 ·  ⭐ 11K) - The easy-to-use and developer-friendly enterprise CMS powered by Django. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/django-cms/django-cms) (👨‍💻 600 · 🔀 3.1K · 📦 5.5K · 📋 3.6K - 0% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/django-cms/django-cms) (👨‍💻 600 · 🔀 3.1K · 📦 5.5K · 📋 3.6K - 0% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/django-cms/django-cms
 	```
-- [PyPi](https://pypi.org/project/django-cms) (📥 110K / month):
+- [PyPi](https://pypi.org/project/django-cms) (📥 140K / month):
 	```
 	pip install django-cms
 	```
 </details>
-<details><summary><b><a href="https://github.com/stephenmcd/mezzanine">mezzanine</a></b> (🥉27 ·  ⭐ 4.8K · 📉) - CMS framework for Django. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="https://github.com/wagtail/wagtail">wagtail</a></b> (🥉37 ·  ⭐ 20K · 📉) - A Django content management system focused on flexibility and user experience. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/stephenmcd/mezzanine) (👨‍💻 330 · 🔀 1.6K · 📋 1.1K - 4% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/wagtail/wagtail) (👨‍💻 1.1K · 🔀 4.5K · 📦 12K · 📋 5.5K - 15% open · ⏱️ 30.03.2026):
+
+	```
+	git clone https://github.com/wagtail/wagtail
+	```
+- [PyPi](https://pypi.org/project/wagtail):
+	```
+	pip install wagtail
+	```
+</details>
+<details><summary><b><a href="https://github.com/stephenmcd/mezzanine">mezzanine</a></b> (🥉32 ·  ⭐ 4.8K · 📈) - CMS framework for Django. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+
+- [GitHub](https://github.com/stephenmcd/mezzanine) (👨‍💻 330 · 🔀 1.5K · 📦 2.5K · 📋 1.1K - 4% open · ⏱️ 14.02.2026):
 
 	```
 	git clone https://github.com/stephenmcd/mezzanine
 	```
-- [PyPi](https://pypi.org/project/mezzanine) (📥 9.2K / month):
+- [PyPi](https://pypi.org/project/mezzanine) (📥 9.6K / month):
 	```
 	pip install mezzanine
 	```
@@ -1826,24 +1826,24 @@ _E-Commerce frameworks which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/django-oscar/django-oscar">django-oscar</a></b> (🥇35 ·  ⭐ 6.6K) - Domain-driven e-commerce for Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/django-oscar/django-oscar) (👨‍💻 380 · 🔀 2.2K · 📦 1.2K · 📋 1.5K - 6% open · ⏱️ 16.02.2026):
+- [GitHub](https://github.com/django-oscar/django-oscar) (👨‍💻 380 · 🔀 2.2K · 📦 1.2K · 📋 1.5K - 7% open · ⏱️ 16.02.2026):
 
 	```
 	git clone https://github.com/django-oscar/django-oscar
 	```
-- [PyPi](https://pypi.org/project/django-oscar) (📥 56K / month):
+- [PyPi](https://pypi.org/project/django-oscar) (📥 67K / month):
 	```
 	pip install django-oscar
 	```
 </details>
-<details><summary><b><a href="https://github.com/saleor/saleor">saleor</a></b> (🥈32 ·  ⭐ 23K) - Saleor Core: the high performance, composable, headless commerce API. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/saleor/saleor">saleor</a></b> (🥈31 ·  ⭐ 23K) - Saleor Core: the high performance, composable, headless commerce API. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/saleor/saleor) (👨‍💻 320 · 🔀 5.8K · 📦 8 · 📋 4.4K - 4% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/saleor/saleor) (👨‍💻 320 · 🔀 5.8K · 📦 8 · 📋 4.4K - 4% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/saleor/saleor
 	```
-- [PyPi](https://pypi.org/project/saleor) (📥 25 / month):
+- [PyPi](https://pypi.org/project/saleor) (📥 14 / month):
 	```
 	pip install saleor
 	```
@@ -1855,7 +1855,7 @@ _E-Commerce frameworks which use Django under the hood._
 	```
 	git clone https://github.com/shuup/shuup
 	```
-- [PyPi](https://pypi.org/project/shuup) (📥 3.8K / month):
+- [PyPi](https://pypi.org/project/shuup) (📥 4.3K / month):
 	```
 	pip install shuup
 	```
@@ -1872,9 +1872,9 @@ _E-Commerce frameworks which use Django under the hood._
 
 _Analytics frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/milesmcc/shynet">shynet</a></b> (🥇18 ·  ⭐ 3.1K · 💤) - Modern, privacy-friendly, and detailed web analytics that works without cookies or JS. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/milesmcc/shynet">shynet</a></b> (🥇19 ·  ⭐ 3.1K) - Modern, privacy-friendly, and detailed web analytics that works without cookies or JS. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/milesmcc/shynet) (👨‍💻 38 · 🔀 200 · 📋 190 - 26% open · ⏱️ 19.12.2024):
+- [GitHub](https://github.com/milesmcc/shynet) (👨‍💻 38 · 🔀 200 · 📋 190 - 26% open · ⏱️ 15.03.2026):
 
 	```
 	git clone https://github.com/milesmcc/shynet
@@ -1892,9 +1892,9 @@ _Analytics frameworks which use Django under the hood._
 
 _Project management frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/makeplane/plane">plane</a></b> (🥇30 ·  ⭐ 46K) - Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/makeplane/plane">plane</a></b> (🥇29 ·  ⭐ 47K) - Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/makeplane/plane) (👨‍💻 140 · 🔀 3.6K · 📥 150K · 📋 1.5K - 38% open · ⏱️ 23.02.2026):
+- [GitHub](https://github.com/makeplane/plane) (👨‍💻 140 · 🔀 3.8K · 📥 160K · 📋 1.6K - 39% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/makeplane/plane
@@ -1902,7 +1902,7 @@ _Project management frameworks which use Django under the hood._
 </details>
 <details><summary><b><a href="https://github.com/kaleidos-ventures/taiga">taiga</a></b> (🥉12 ·  ⭐ 550 · 💤) - Taiga is a free and open-source project management for cross-functional agile teams. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/kaleidos-ventures/taiga) (👨‍💻 11 · 🔀 77 · ⏱️ 13.12.2023):
+- [GitHub](https://github.com/kaleidos-ventures/taiga) (👨‍💻 11 · 🔀 78 · ⏱️ 13.12.2023):
 
 	```
 	git clone https://github.com/kaleidos-ventures/taiga
@@ -1918,7 +1918,7 @@ _Monitoring frameworks which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/getsentry/sentry">sentry</a></b> (🥇38 ·  ⭐ 43K) - Developer-first error tracking and performance monitoring. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/getsentry/sentry) (👨‍💻 1K · 🔀 4.6K · 📥 6.1K · 📦 750 · 📋 17K - 11% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/getsentry/sentry) (👨‍💻 1K · 🔀 4.6K · 📥 6K · 📦 750 · 📋 17K - 10% open · ⏱️ 01.04.2026):
 
 	```
 	git clone https://github.com/getsentry/sentry
@@ -1932,17 +1932,17 @@ _Monitoring frameworks which use Django under the hood._
 
 _Security frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/DefectDojo/django-DefectDojo">DefectDojo</a></b> (🥇34 ·  ⭐ 4.5K) - Open-Source Unified Vulnerability Management, DevSecOps & ASPM. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/DefectDojo/django-DefectDojo">DefectDojo</a></b> (🥇34 ·  ⭐ 4.6K) - Open-Source Unified Vulnerability Management, DevSecOps & ASPM. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/DefectDojo/django-DefectDojo) (👨‍💻 550 · 🔀 1.8K · 📥 700K · 📋 3.2K - 6% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/DefectDojo/django-DefectDojo) (👨‍💻 560 · 🔀 1.8K · 📥 720K · 📋 3.2K - 6% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/DefectDojo/django-DefectDojo
 	```
 </details>
-<details><summary><b><a href="https://github.com/MobSF/Mobile-Security-Framework-MobSF">Mobile Security Framework (MobSF)</a></b> (🥉26 ·  ⭐ 20K) - Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing,.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/MobSF/Mobile-Security-Framework-MobSF">Mobile Security Framework (MobSF)</a></b> (🥉26 ·  ⭐ 21K) - Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing,.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/MobSF/Mobile-Security-Framework-MobSF) (👨‍💻 100 · 🔀 3.5K · 📦 5 · 📋 1.5K - 1% open · ⏱️ 26.01.2026):
+- [GitHub](https://github.com/MobSF/Mobile-Security-Framework-MobSF) (👨‍💻 100 · 🔀 3.5K · 📦 7 · 📋 1.5K - 1% open · ⏱️ 23.03.2026):
 
 	```
 	git clone https://github.com/MobSF/Mobile-Security-Framework-MobSF
@@ -1950,7 +1950,7 @@ _Security frameworks which use Django under the hood._
 </details>
 <details><summary><b><a href="https://github.com/intelowlproject/IntelOwl">Intel owl</a></b> (🥉23 ·  ⭐ 4.5K) - IntelOwl: manage your Threat Intelligence at scale. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/intelowlproject/IntelOwl) (👨‍💻 85 · 🔀 580 · 📋 700 - 6% open · ⏱️ 07.02.2026):
+- [GitHub](https://github.com/intelowlproject/IntelOwl) (👨‍💻 85 · 🔀 630 · 📋 750 - 5% open · ⏱️ 07.02.2026):
 
 	```
 	git clone https://github.com/intelowlproject/IntelOwl
@@ -1962,9 +1962,9 @@ _Security frameworks which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/intuitem/ciso-assistant-community">CISO Assistant (Community Edition)</a></b> (🥇23 ·  ⭐ 3.6K) - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, Privacy, and.. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/intuitem/ciso-assistant-community">CISO Assistant (Community Edition)</a></b> (🥇23 ·  ⭐ 3.9K) - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, Privacy, and.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/intuitem/ciso-assistant-community) (👨‍💻 83 · 🔀 610 · 📋 630 - 12% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/intuitem/ciso-assistant-community) (👨‍💻 88 · 🔀 660 · 📋 680 - 12% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/intuitem/ciso-assistant-community
@@ -1978,7 +1978,7 @@ _Security frameworks which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/jumpserver/jumpserver">JumpServer (Community Edition)</a></b> (🥇34 ·  ⭐ 30K) - JumpServer is an open-source Privileged Access Management (PAM) platform that provides DevOps and IT teams with on-.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/jumpserver/jumpserver) (👨‍💻 180 · 🔀 5.6K · 📥 100K · 📦 21 · 📋 7.6K - 0% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/jumpserver/jumpserver) (👨‍💻 180 · 🔀 5.6K · 📥 110K · 📦 21 · 📋 7.7K - 1% open · ⏱️ 24.03.2026):
 
 	```
 	git clone https://github.com/jumpserver/jumpserver
@@ -1992,9 +1992,9 @@ _Security frameworks which use Django under the hood._
 
 _Photo management frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/LibrePhotos/librephotos">librephotos</a></b> (🥇21 ·  ⭐ 7.9K) - A self-hosted open source photo management service. This is the repository of the backend. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/LibrePhotos/librephotos">librephotos</a></b> (🥇21 ·  ⭐ 8K) - A self-hosted open source photo management service. This is the repository of the backend. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/LibrePhotos/librephotos) (👨‍💻 80 · 🔀 370 · 📋 900 - 25% open · ⏱️ 23.02.2026):
+- [GitHub](https://github.com/LibrePhotos/librephotos) (👨‍💻 80 · 🔀 370 · 📋 900 - 24% open · ⏱️ 04.03.2026):
 
 	```
 	git clone https://github.com/LibrePhotos/librephotos
@@ -2008,9 +2008,9 @@ _Photo management frameworks which use Django under the hood._
 
 _Recipe management frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/TandoorRecipes/recipes">Tandoor Recipes</a></b> (🥇26 ·  ⭐ 8K) - Application for managing recipes, planning meals, building shopping lists and much much more!. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/TandoorRecipes/recipes">Tandoor Recipes</a></b> (🥇27 ·  ⭐ 8.1K) - Application for managing recipes, planning meals, building shopping lists and much much more!. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/TandoorRecipes/recipes) (👨‍💻 480 · 🔀 770 · 📋 2.4K - 14% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/TandoorRecipes/recipes) (👨‍💻 490 · 🔀 780 · 📋 2.4K - 12% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/TandoorRecipes/recipes
@@ -2024,9 +2024,9 @@ _Recipe management frameworks which use Django under the hood._
 
 _Document management frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/paperless-ngx/paperless-ngx">Paperless-ngx</a></b> (🥇33 ·  ⭐ 37K) - A community-supported supercharged document management system: scan, index and archive all your documents. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/paperless-ngx/paperless-ngx">Paperless-ngx</a></b> (🥇33 ·  ⭐ 38K) - A community-supported supercharged document management system: scan, index and archive all your documents. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/paperless-ngx/paperless-ngx) (👨‍💻 430 · 🔀 2.3K · 📥 260K · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/paperless-ngx/paperless-ngx) (👨‍💻 440 · 🔀 2.4K · 📥 260K · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/paperless-ngx/paperless-ngx
@@ -2040,9 +2040,9 @@ _Document management frameworks which use Django under the hood._
 
 _Education frameworks which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/openedx/openedx-platform">Open edX</a></b> (🥇29 ·  ⭐ 8K) - The Open edX LMS & Studio, powering education sites around the world!. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/openedx/openedx-platform">Open edX</a></b> (🥇29 ·  ⭐ 8.1K) - The Open edX LMS & Studio, powering education sites around the world!. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/openedx/openedx-platform) (👨‍💻 1.5K · 🔀 3.9K · 📦 3 · 📋 1K - 33% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/openedx/openedx-platform) (👨‍💻 1.5K · 🔀 3.9K · 📦 3 · 📋 1K - 33% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/openedx/edx-platform
@@ -2056,9 +2056,9 @@ _Education frameworks which use Django under the hood._
 
 _Inventory management systems which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/inventree/InvenTree">InvenTree</a></b> (🥇30 ·  ⭐ 6.5K) - Open Source Inventory Management System. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/inventree/InvenTree">InvenTree</a></b> (🥇30 ·  ⭐ 6.7K) - Open Source Inventory Management System. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/inventree/InvenTree) (👨‍💻 130 · 🔀 1.2K · 📥 3.1K · 📦 8 · 📋 3.3K - 4% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/inventree/InvenTree) (👨‍💻 140 · 🔀 1.3K · 📥 3.2K · 📦 8 · 📋 3.3K - 4% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/inventree/InvenTree
@@ -2090,7 +2090,7 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/netbox-community/netbox">netbox</a></b> (🥇32 ·  ⭐ 20K) - The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free:.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/netbox-community/netbox) (👨‍💻 460 · 🔀 2.9K · 📋 12K - 2% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/netbox-community/netbox) (👨‍💻 460 · 🔀 2.9K · 📋 12K - 1% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/netbox-community/netbox
@@ -2102,9 +2102,9 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/autotest/autotest">Autotest (fully automated testing primarily designed to test the Linux kernel) dashboard backend.</a></b> (🥇18 ·  ⭐ 720 · 💤) - Autotest - Fully automated tests on Linux. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/autotest/autotest">Autotest (fully automated testing primarily designed to test the Linux kernel) dashboard backend.</a></b> (🥇19 ·  ⭐ 720 · 💤) - Autotest - Fully automated tests on Linux. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/autotest/autotest) (👨‍💻 300 · 🔀 340 · 📦 42 · 📋 400 - 28% open · ⏱️ 01.12.2023):
+- [GitHub](https://github.com/autotest/autotest) (👨‍💻 300 · 🔀 340 · 📦 44 · 📋 400 - 28% open · ⏱️ 01.12.2023):
 
 	```
 	git clone https://github.com/autotest/autotest
@@ -2113,7 +2113,7 @@ _Network automation systems which use Django under the hood._
 <details><summary>Show 4 hidden projects...</summary>
 
 - <b><a href="https://github.com/kernelci/dashboard">KernelCI (distributed test automation system focused on upstream kernel development) dashboard backend.</a></b> (🥈16 ·  ⭐ 6) - KernelCI web dashboard. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://gitlab.com/lava/lava">Linaro Automated Validation Architecture (LAVA)</a></b> (🥉7 ·  ⭐ 16 · 💤) - LAVA is a continuous integration system for deploying operating systems onto physical and virtual hardware for running.. <code>❗Unlicensed</code>
+- <b><a href="https://gitlab.com/lava/lava">Linaro Automated Validation Architecture (LAVA)</a></b> (🥉7 ·  ⭐ 17 · 💤) - LAVA is a continuous integration system for deploying operating systems onto physical and virtual hardware for running.. <code>❗Unlicensed</code>
 - <b><a href="https://github.com/avocado-framework/avocado-server">Avocado (fully automated testing primarily designed to test the Linux kernel) server backend.</a></b> (🥉6 ·  ⭐ 3 · 💀) - REST based interface for applications to interact with an avocado server. <code>❗Unlicensed</code>
 - <b><a href="https://gitlab.com/Linaro/squad/squad">Squad (Software Quality Dashboard for LAVA) backend.</a></b> ( ⭐ 1 · 💤) -  <code>❗Unlicensed</code>
 </details>
@@ -2125,12 +2125,12 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/georgemarshall/django-cryptography">django-cryptography</a></b> (🥇18 ·  ⭐ 410 · 💤) - Easily encrypt data in Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/georgemarshall/django-cryptography) (👨‍💻 4 · 🔀 80 · 📋 75 - 57% open · ⏱️ 16.02.2024):
+- [GitHub](https://github.com/georgemarshall/django-cryptography) (👨‍💻 4 · 🔀 81 · 📋 75 - 57% open · ⏱️ 16.02.2024):
 
 	```
 	git clone https://github.com/georgemarshall/django-cryptography
 	```
-- [PyPi](https://pypi.org/project/django-cryptography) (📥 220K / month):
+- [PyPi](https://pypi.org/project/django-cryptography) (📥 240K / month):
 	```
 	pip install django-cryptography
 	```
@@ -2142,7 +2142,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/luojilab/django-mirage-field
 	```
-- [PyPi](https://pypi.org/project/django-mirage-field) (📥 32K / month):
+- [PyPi](https://pypi.org/project/django-mirage-field) (📥 36K / month):
 	```
 	pip install django-mirage-field
 	```
@@ -2160,14 +2160,14 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/django-phonenumber-field/django-phonenumber-field">django-phonenumber-field</a></b> (🥇35 ·  ⭐ 1.5K) - A django model and form field for normalised phone numbers using python-phonenumbers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-phonenumber-field/django-phonenumber-field">django-phonenumber-field</a></b> (🥇34 ·  ⭐ 1.5K) - A django model and form field for normalised phone numbers using python-phonenumbers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-phonenumber-field/django-phonenumber-field) (👨‍💻 120 · 🔀 310 · 📥 46 · 📦 32K · 📋 240 - 3% open · ⏱️ 11.02.2026):
+- [GitHub](https://github.com/django-phonenumber-field/django-phonenumber-field) (👨‍💻 120 · 🔀 300 · 📥 50 · 📦 32K · 📋 240 - 2% open · ⏱️ 20.03.2026):
 
 	```
 	git clone https://github.com/stefanfoulis/django-phonenumber-field
 	```
-- [PyPi](https://pypi.org/project/django-phonenumber-field) (📥 3.9M / month):
+- [PyPi](https://pypi.org/project/django-phonenumber-field) (📥 4.4M / month):
 	```
 	pip install django-phonenumber-field
 	```
@@ -2189,19 +2189,19 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/furious-luke/django-address
 	```
-- [PyPi](https://pypi.org/project/django-address) (📥 15K / month):
+- [PyPi](https://pypi.org/project/django-address) (📥 20K / month):
 	```
 	pip install django-address
 	```
 </details>
-<details><summary><b><a href="https://github.com/openwisp/django-loci">django-loci</a></b> (🥈23 ·  ⭐ 190) - Reusable Django app for storing geographic and indoor coordinates. Maintained by the OpenWISP Project. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/openwisp/django-loci">django-loci</a></b> (🥇24 ·  ⭐ 190) - Reusable Django app for storing geographic and indoor coordinates. Maintained by the OpenWISP Project. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/openwisp/django-loci) (👨‍💻 33 · 🔀 48 · 📦 15 · 📋 47 - 4% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/openwisp/django-loci) (👨‍💻 34 · 🔀 49 · 📦 15 · 📋 48 - 4% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/openwisp/django-loci
 	```
-- [PyPi](https://pypi.org/project/django-loci) (📥 4.1K / month):
+- [PyPi](https://pypi.org/project/django-loci) (📥 11K / month):
 	```
 	pip install django-loci
 	```
@@ -2213,7 +2213,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/madisona/django-google-maps
 	```
-- [PyPi](https://pypi.org/project/django-google-maps) (📥 31K / month):
+- [PyPi](https://pypi.org/project/django-google-maps) (📥 24K / month):
 	```
 	pip install django-google-maps
 	```
@@ -2225,7 +2225,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/Simon-the-Shark/django-mapbox-location-field
 	```
-- [PyPi](https://pypi.org/project/django-mapbox-location-field) (📥 1.3K / month):
+- [PyPi](https://pypi.org/project/django-mapbox-location-field) (📥 1.9K / month):
 	```
 	pip install django-mapbox-location-field
 	```
@@ -2240,45 +2240,45 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/django-commons/django-simple-history">django-simple-history</a></b> (🥇36 ·  ⭐ 2.4K) - Store model history and view/revert changes from admin site. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/django-commons/django-simple-history) (👨‍💻 190 · 🔀 470 · 📥 11 · 📦 7.2K · 📋 620 - 25% open · ⏱️ 16.12.2025):
-
-	```
-	git clone https://github.com/jazzband/django-simple-history
-	```
-- [PyPi](https://pypi.org/project/django-simple-history) (📥 2.9M / month):
-	```
-	pip install django-simple-history
-	```
-</details>
-<details><summary><b><a href="https://github.com/etianen/django-reversion">django-reversion</a></b> (🥈35 ·  ⭐ 3.2K) - django-reversion is an extension to the Django web framework that provides version control for model instances. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/etianen/django-reversion">django-reversion</a></b> (🥇35 ·  ⭐ 3.2K) - django-reversion is an extension to the Django web framework that provides version control for model instances. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/etianen/django-reversion) (👨‍💻 200 · 🔀 460 · 📦 7.9K · 📋 660 - 3% open · ⏱️ 01.02.2026):
 
 	```
 	git clone https://github.com/etianen/django-reversion
 	```
-- [PyPi](https://pypi.org/project/django-reversion) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/django-reversion) (📥 1.6M / month):
 	```
 	pip install django-reversion
 	```
 </details>
-<details><summary><b><a href="https://github.com/jazzband/django-auditlog">django-auditlog</a></b> (🥈33 ·  ⭐ 1.3K) - A Django app that keeps a log of changes made to an object. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-commons/django-simple-history">django-simple-history</a></b> (🥇35 ·  ⭐ 2.4K) - Store model history and view/revert changes from admin site. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/django-auditlog) (👨‍💻 100 · 🔀 410 · 📥 510 · 📦 1.7K · 📋 330 - 26% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/django-commons/django-simple-history) (👨‍💻 190 · 🔀 480 · 📥 11 · 📦 7.2K · 📋 620 - 25% open · ⏱️ 13.03.2026):
+
+	```
+	git clone https://github.com/jazzband/django-simple-history
+	```
+- [PyPi](https://pypi.org/project/django-simple-history) (📥 3.4M / month):
+	```
+	pip install django-simple-history
+	```
+</details>
+<details><summary><b><a href="https://github.com/jazzband/django-auditlog">django-auditlog</a></b> (🥈32 ·  ⭐ 1.4K) - A Django app that keeps a log of changes made to an object. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/jazzband/django-auditlog) (👨‍💻 100 · 🔀 400 · 📥 510 · 📦 1.8K · 📋 340 - 26% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-auditlog
 	```
-- [PyPi](https://pypi.org/project/django-auditlog) (📥 970K / month):
+- [PyPi](https://pypi.org/project/django-auditlog) (📥 1.1M / month):
 	```
 	pip install django-auditlog
 	```
 </details>
 <details><summary><b><a href="https://github.com/soynatan/django-easy-audit">django-easy-audit</a></b> (🥉27 ·  ⭐ 840) - Yet another Django audit log app, hopefully the simplest one. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/soynatan/django-easy-audit) (👨‍💻 56 · 🔀 180 · 📦 370 · 📋 170 - 49% open · ⏱️ 31.01.2026):
+- [GitHub](https://github.com/soynatan/django-easy-audit) (👨‍💻 57 · 🔀 190 · 📦 370 · 📋 170 - 49% open · ⏱️ 11.03.2026):
 
 	```
 	git clone https://github.com/soynatan/django-easy-audit
@@ -2288,26 +2288,26 @@ _Network automation systems which use Django under the hood._
 	pip install django-easy-audit
 	```
 </details>
-<details><summary><b><a href="https://github.com/romgar/django-dirtyfields">django-dirtyfields</a></b> (🥉24 ·  ⭐ 650) - Tracking dirty fields on a Django model. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/romgar/django-dirtyfields">django-dirtyfields</a></b> (🥉25 ·  ⭐ 650) - Tracking dirty fields on a Django model. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/romgar/django-dirtyfields) (👨‍💻 44 · 🔀 95 · 📦 700 · 📋 74 - 14% open · ⏱️ 22.01.2026):
+- [GitHub](https://github.com/romgar/django-dirtyfields) (👨‍💻 44 · 🔀 95 · 📦 710 · 📋 75 - 14% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/romgar/django-dirtyfields
 	```
-- [PyPi](https://pypi.org/project/django-dirtyfields) (📥 550K / month):
+- [PyPi](https://pypi.org/project/django-dirtyfields) (📥 590K / month):
 	```
 	pip install django-dirtyfields
 	```
 </details>
-<details><summary><b><a href="https://github.com/craigds/django-fieldsignals">django-fieldsignals</a></b> (🥉18 ·  ⭐ 120) - Django signals for changed fields. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/craigds/django-fieldsignals">django-fieldsignals</a></b> (🥉17 ·  ⭐ 120) - Django signals for changed fields. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/craigds/django-fieldsignals) (👨‍💻 5 · 🔀 11 · 📦 360 · 📋 17 - 5% open · ⏱️ 25.12.2025):
 
 	```
 	git clone https://github.com/craigds/django-fieldsignals
 	```
-- [PyPi](https://pypi.org/project/django-fieldsignals) (📥 51K / month):
+- [PyPi](https://pypi.org/project/django-fieldsignals) (📥 59K / month):
 	```
 	pip install django-fieldsignals
 	```
@@ -2322,31 +2322,31 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/lamby/django-slack">django-slack</a></b> (🥇22 ·  ⭐ 240) - Slack integration for Django, using the templating engine to generate messages. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/lamby/django-slack) (👨‍💻 30 · 🔀 55 · 📦 470 · 📋 63 - 14% open · ⏱️ 11.07.2025):
-
-	```
-	git clone https://github.com/lamby/django-slack
-	```
-- [PyPi](https://pypi.org/project/django-slack) (📥 110K / month):
-	```
-	pip install django-slack
-	```
-</details>
-<details><summary><b><a href="https://github.com/stefanfoulis/django-sendsms">django-sendsms</a></b> (🥈17 ·  ⭐ 270 · 💤) - A simple API to send SMS messages. It is modeled after the django email api. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/stefanfoulis/django-sendsms">django-sendsms</a></b> (🥇17 ·  ⭐ 270 · 💤) - A simple API to send SMS messages. It is modeled after the django email api. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/stefanfoulis/django-sendsms) (👨‍💻 19 · 🔀 87 · 📦 390 · 📋 24 - 20% open · ⏱️ 27.12.2021):
 
 	```
 	git clone https://github.com/stefanfoulis/django-sendsms
 	```
-- [PyPi](https://pypi.org/project/django-sendsms) (📥 5.5K / month):
+- [PyPi](https://pypi.org/project/django-sendsms) (📥 7.4K / month):
 	```
 	pip install django-sendsms
 	```
 </details>
-<details><summary><b><a href="https://github.com/roaldnefs/django-sms">django-sms</a></b> (🥉13 ·  ⭐ 59 · 💤) - A Django app for sending SMS with interchangeable backends. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/lamby/django-slack">django-slack</a></b> (🥇17 ·  ⭐ 240) - Slack integration for Django, using the templating engine to generate messages. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/lamby/django-slack) (👨‍💻 30 · 🔀 55 · 📦 470 · 📋 63 - 14% open · ⏱️ 11.07.2025):
+
+	```
+	git clone https://github.com/lamby/django-slack
+	```
+- [PyPi](https://pypi.org/project/django-slack):
+	```
+	pip install django-slack
+	```
+</details>
+<details><summary><b><a href="https://github.com/roaldnefs/django-sms">django-sms</a></b> (🥉13 ·  ⭐ 60 · 💤) - A Django app for sending SMS with interchangeable backends. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/roaldnefs/django-sms) (👨‍💻 3 · 🔀 13 · 📋 16 - 43% open · ⏱️ 07.01.2024):
 
@@ -2365,7 +2365,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/Ninjaclasher/django-discord-integration
 	```
-- [PyPi](https://pypi.org/project/django-discord-integration) (📥 1K / month):
+- [PyPi](https://pypi.org/project/django-discord-integration) (📥 880 / month):
 	```
 	pip install django-discord-integration
 	```
@@ -2387,7 +2387,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/jschneier/django-storages
 	```
-- [PyPi](https://pypi.org/project/django-storages) (📥 8.7M / month):
+- [PyPi](https://pypi.org/project/django-storages) (📥 9.8M / month):
 	```
 	pip install django-storages
 	```
@@ -2399,7 +2399,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/py-pa/django-minio-storage
 	```
-- [PyPi](https://pypi.org/project/django-minio-storage) (📥 33K / month):
+- [PyPi](https://pypi.org/project/django-minio-storage) (📥 51K / month):
 	```
 	pip install django-minio-storage
 	```
@@ -2416,7 +2416,7 @@ _Network automation systems which use Django under the hood._
 
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://github.com/openedx/event-bus-kafka">edx-event-bus-kafka</a></b> (🥇18 ·  ⭐ 7) - Kafka implementation for Open edX event bus. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code>
+- <b><a href="https://github.com/openedx/event-bus-kafka">edx-event-bus-kafka</a></b> (🥇17 ·  ⭐ 7) - Kafka implementation for Open edX event bus. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code>
 </details>
 <br>
 
@@ -2424,46 +2424,46 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing">eventsourcing</a></b> (🥇28 ·  ⭐ 1.6K) - A library for event sourcing in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing">eventsourcing</a></b> (🥇27 ·  ⭐ 1.6K) - A library for event sourcing in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/pyeventsourcing/eventsourcing) (👨‍💻 29 · 🔀 140 · 📦 200 · 📋 100 - 1% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/pyeventsourcing/eventsourcing) (👨‍💻 29 · 🔀 140 · 📦 200 · 📋 110 - 2% open · ⏱️ 27.03.2026):
 
 	```
 	git clone https://github.com/pyeventsourcing/eventsourcing
 	```
-- [PyPi](https://pypi.org/project/eventsourcing) (📥 65K / month):
+- [PyPi](https://pypi.org/project/eventsourcing) (📥 89K / month):
 	```
 	pip install eventsourcing
 	```
 </details>
-<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing-django">eventsourcing-django</a></b> (🥈14 ·  ⭐ 55) - Python package for eventsourcing with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing-django">eventsourcing-django</a></b> (🥈11 ·  ⭐ 55) - Python package for eventsourcing with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/pyeventsourcing/eventsourcing-django) (👨‍💻 7 · 🔀 14 · 📦 10 · 📋 5 - 60% open · ⏱️ 09.06.2025):
+- [GitHub](https://github.com/pyeventsourcing/eventsourcing-django) (👨‍💻 7 · 🔀 15 · 📦 10 · 📋 5 - 60% open · ⏱️ 09.06.2025):
 
 	```
 	git clone https://github.com/pyeventsourcing/eventsourcing-django
 	```
-- [PyPi](https://pypi.org/project/eventsourcing-django) (📥 3.3K / month):
+- [PyPi](https://pypi.org/project/eventsourcing-django):
 	```
 	pip install eventsourcing-django
 	```
 </details>
-<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing-kurrentdb">eventsourcing-eventstoredb</a></b> (🥉7 ·  ⭐ 20) - Python package for eventsourcing with KurrentDB. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/pyeventsourcing/eventsourcing-kurrentdb">eventsourcing-eventstoredb</a></b> (🥉5 ·  ⭐ 20) - Python package for eventsourcing with KurrentDB. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/pyeventsourcing/eventsourcing-kurrentdb) (👨‍💻 2 · 🔀 1 · ⏱️ 14.05.2025):
 
 	```
 	git clone https://github.com/pyeventsourcing/eventsourcing-eventstoredb
 	```
-- [PyPi](https://pypi.org/project/eventsourcing-eventstoredb) (📥 620 / month):
+- [PyPi](https://pypi.org/project/eventsourcing-eventstoredb):
 	```
 	pip install eventsourcing-eventstoredb
 	```
 </details>
 <details><summary>Show 2 hidden projects...</summary>
 
-- <b><a href="https://github.com/pyeventsourcing/eventsourcing-dynamodb">eventsourcing-dynamodb</a></b> (🥉6 ·  ⭐ 8 · 💤) - Python package for eventsourcing with DynamoDB. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/pyeventsourcing/eventsourcing-axonserver">eventsourcing-axonserver</a></b> (🥉4 ·  ⭐ 3) - Python package for eventsourcing with Axon Server. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/pyeventsourcing/eventsourcing-dynamodb">eventsourcing-dynamodb</a></b> (🥉5 ·  ⭐ 8 · 💤) - Python package for eventsourcing with DynamoDB. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/pyeventsourcing/eventsourcing-axonserver">eventsourcing-axonserver</a></b> (🥉5 ·  ⭐ 3) - Python package for eventsourcing with Axon Server. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
 </details>
 <br>
 
@@ -2471,14 +2471,14 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/ag2ai/faststream">FastStream</a></b> (🥇34 ·  ⭐ 5K) - FastStream is a powerful and easy-to-use asynchronous Python framework for building asynchronous services interacting.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/ag2ai/faststream">FastStream</a></b> (🥇35 ·  ⭐ 5.1K) - FastStream is a powerful and easy-to-use asynchronous Python framework for building asynchronous services interacting.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/ag2ai/faststream) (👨‍💻 150 · 🔀 320 · 📦 820 · 📋 900 - 10% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/ag2ai/faststream) (👨‍💻 150 · 🔀 330 · 📦 840 · 📋 900 - 10% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/ag2ai/faststream
 	```
-- [PyPi](https://pypi.org/project/faststream) (📥 810K / month):
+- [PyPi](https://pypi.org/project/faststream) (📥 960K / month):
 	```
 	pip install faststream
 	```
@@ -2491,12 +2491,12 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/saxix/django-concurrency">django-concurrency</a></b> (🥇23 ·  ⭐ 470) - Optimistic lock implementation for Django. Prevents users from doing concurrent editing. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/saxix/django-concurrency) (👨‍💻 27 · 🔀 52 · 📦 220 · 📋 78 - 2% open · ⏱️ 20.07.2025):
+- [GitHub](https://github.com/saxix/django-concurrency) (👨‍💻 27 · 🔀 52 · 📦 220 · 📋 78 - 1% open · ⏱️ 24.03.2026):
 
 	```
 	git clone https://github.com/saxix/django-concurrency
 	```
-- [PyPi](https://pypi.org/project/django-concurrency) (📥 170K / month):
+- [PyPi](https://pypi.org/project/django-concurrency) (📥 160K / month):
 	```
 	pip install django-concurrency
 	```
@@ -2504,7 +2504,7 @@ _Network automation systems which use Django under the hood._
 <details><summary>Show 2 hidden projects...</summary>
 
 - <b><a href="https://github.com/gavinwahl/django-optimistic-lock">django-optimistic-lock</a></b> (🥉13 ·  ⭐ 120 · 💀) - Offline optimistic locking for Django. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code>
-- <b><a href="https://github.com/debrouwere/django-locking">django-locking</a></b> (🥉8 ·  ⭐ 140 · 💀) - Prevents users from doing concurrent editing in Django. Works out of the box in the admin interface, or you can.. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/debrouwere/django-locking">django-locking</a></b> (🥉7 ·  ⭐ 140 · 💀) - Prevents users from doing concurrent editing in Django. Works out of the box in the admin interface, or you can.. <code>❗Unlicensed</code>
 </details>
 <br>
 
@@ -2519,31 +2519,31 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/brobin/django-seed
 	```
-- [PyPi](https://pypi.org/project/django-seed) (📥 32K / month):
+- [PyPi](https://pypi.org/project/django-seed) (📥 31K / month):
 	```
 	pip install django-seed
 	```
 </details>
 <details><summary><b><a href="https://github.com/davedash/django-fixture-magic">django-fixture-magic</a></b> (🥉19 ·  ⭐ 390 · 💤) - Utilities to extract and manipulate Django Fixtures. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/davedash/django-fixture-magic) (👨‍💻 36 · 🔀 90 · 📦 180 · 📋 35 - 34% open · ⏱️ 26.10.2023):
+- [GitHub](https://github.com/davedash/django-fixture-magic) (👨‍💻 36 · 🔀 89 · 📦 180 · 📋 35 - 34% open · ⏱️ 26.10.2023):
 
 	```
 	git clone https://github.com/davedash/django-fixture-magic
 	```
-- [PyPi](https://pypi.org/project/django-fixture-magic) (📥 31K / month):
+- [PyPi](https://pypi.org/project/django-fixture-magic) (📥 47K / month):
 	```
 	pip install django-fixture-magic
 	```
 </details>
-<details><summary><b><a href="https://github.com/klen/mixer">mixer</a></b> (🥉16 ·  ⭐ 960 · 💤) - Mixer -- Is a fixtures replacement. Supported Django, Flask, SqlAlchemy and custom python objects. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/klen/mixer">mixer</a></b> (🥉16 ·  ⭐ 950 · 💤) - Mixer -- Is a fixtures replacement. Supported Django, Flask, SqlAlchemy and custom python objects. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/klen/mixer) (👨‍💻 43 · 🔀 92 · 📋 87 - 43% open · ⏱️ 23.03.2022):
+- [GitHub](https://github.com/klen/mixer) (👨‍💻 43 · 🔀 91 · 📋 87 - 43% open · ⏱️ 23.03.2022):
 
 	```
 	git clone https://github.com/klen/mixer
 	```
-- [PyPi](https://pypi.org/project/mixer) (📥 190K / month):
+- [PyPi](https://pypi.org/project/mixer) (📥 220K / month):
 	```
 	pip install mixer
 	```
@@ -2558,26 +2558,26 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/model-bakers/model_bakery">model-bakery</a></b> (🥇22 ·  ⭐ 970) - Object factory for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/model-bakers/model_bakery">model-bakery</a></b> (🥇23 ·  ⭐ 980) - Object factory for Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/model-bakers/model_bakery) (👨‍💻 65 · 🔀 100 · 📋 160 - 10% open · ⏱️ 13.02.2026):
+- [GitHub](https://github.com/model-bakers/model_bakery) (👨‍💻 66 · 🔀 100 · 📋 160 - 9% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/model-bakers/model_bakery
 	```
-- [PyPi](https://pypi.org/project/model-bakery/) (📥 1.5M / month):
+- [PyPi](https://pypi.org/project/model-bakery/) (📥 1.9M / month):
 	```
 	pip install model-bakery/
 	```
 </details>
 <details><summary><b><a href="https://github.com/paulocheque/django-dynamic-fixture">django-dynamic-fixture</a></b> (🥉21 ·  ⭐ 390 · 💤) - A complete library to create dynamic model instances for testing purposes. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/paulocheque/django-dynamic-fixture) (👨‍💻 37 · 🔀 63 · 📦 1.3K · 📋 71 - 9% open · ⏱️ 10.10.2024):
+- [GitHub](https://github.com/paulocheque/django-dynamic-fixture) (👨‍💻 37 · 🔀 62 · 📦 1.3K · 📋 71 - 9% open · ⏱️ 10.10.2024):
 
 	```
 	git clone https://github.com/paulocheque/django-dynamic-fixture
 	```
-- [PyPi](https://pypi.org/project/django-dynamic-fixture) (📥 120K / month):
+- [PyPi](https://pypi.org/project/django-dynamic-fixture) (📥 160K / month):
 	```
 	pip install django-dynamic-fixture
 	```
@@ -2590,48 +2590,48 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/zostera/django-bootstrap4">django-bootstrap4</a></b> (🥇33 ·  ⭐ 1K) - Bootstrap 4 integration with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/zostera/django-bootstrap4) (👨‍💻 140 · 🔀 220 · 📦 190K · 📋 160 - 10% open · ⏱️ 06.02.2026):
+- [GitHub](https://github.com/zostera/django-bootstrap4) (👨‍💻 140 · 🔀 220 · 📦 190K · 📋 160 - 10% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/zostera/django-bootstrap4
 	```
-- [PyPi](https://pypi.org/project/django-bootstrap4) (📥 260K / month):
+- [PyPi](https://pypi.org/project/django-bootstrap4) (📥 330K / month):
 	```
 	pip install django-bootstrap4
 	```
 </details>
 <details><summary><b><a href="https://github.com/zostera/django-bootstrap3">django-bootstrap3</a></b> (🥈32 ·  ⭐ 2.3K) - Bootstrap 3 integration with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/zostera/django-bootstrap3) (👨‍💻 100 · 🔀 670 · 📦 20K · ⏱️ 06.02.2026):
+- [GitHub](https://github.com/zostera/django-bootstrap3) (👨‍💻 100 · 🔀 670 · 📦 20K · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/zostera/django-bootstrap3
 	```
-- [PyPi](https://pypi.org/project/django-bootstrap3) (📥 260K / month):
+- [PyPi](https://pypi.org/project/django-bootstrap3) (📥 310K / month):
 	```
 	pip install django-bootstrap3
 	```
 </details>
 <details><summary><b><a href="https://github.com/zostera/django-bootstrap5">django-bootstrap5</a></b> (🥉28 ·  ⭐ 450) - Bootstrap 5 for Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/zostera/django-bootstrap5) (👨‍💻 160 · 🔀 92 · 📦 10K · 📋 110 - 34% open · ⏱️ 11.02.2026):
+- [GitHub](https://github.com/zostera/django-bootstrap5) (👨‍💻 160 · 🔀 92 · 📦 10K · 📋 110 - 34% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/zostera/django-bootstrap5
 	```
-- [PyPi](https://pypi.org/project/django-bootstrap5) (📥 280K / month):
+- [PyPi](https://pypi.org/project/django-bootstrap5) (📥 340K / month):
 	```
 	pip install django-bootstrap5
 	```
 </details>
-<details><summary><b><a href="https://github.com/zelenij/django-bootstrap-v5">django-bootstrap-v5</a></b> (🥉21 ·  ⭐ 100 · 💤) - Bootstrap 5 integration with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/zelenij/django-bootstrap-v5">django-bootstrap-v5</a></b> (🥉22 ·  ⭐ 100 · 💤) - Bootstrap 5 integration with Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/zelenij/django-bootstrap-v5) (👨‍💻 140 · 🔀 41 · 📦 10K · 📋 24 - 33% open · ⏱️ 07.01.2024):
 
 	```
 	git clone https://github.com/zelenij/django-bootstrap-v5
 	```
-- [PyPi](https://pypi.org/project/django-bootstrap-v5) (📥 51K / month):
+- [PyPi](https://pypi.org/project/django-bootstrap-v5) (📥 69K / month):
 	```
 	pip install django-bootstrap-v5
 	```
@@ -2649,7 +2649,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/timonweb/django-bulma
 	```
-- [PyPi](https://pypi.org/project/django-bulma) (📥 3.2K / month):
+- [PyPi](https://pypi.org/project/django-bulma) (📥 4.2K / month):
 	```
 	pip install django-bulma
 	```
@@ -2667,31 +2667,31 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/timonweb/django-tailwind
 	```
-- [PyPi](https://pypi.org/project/django-tailwind) (📥 290K / month):
+- [PyPi](https://pypi.org/project/django-tailwind) (📥 300K / month):
 	```
 	pip install django-tailwind
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-commons/django-tailwind-cli">django-tailwind-cli</a></b> (🥉23 ·  ⭐ 190) - Django and Tailwind integration based on the prebuilt Tailwind CSS CLI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-commons/django-tailwind-cli">django-tailwind-cli</a></b> (🥉22 ·  ⭐ 190) - Django and Tailwind integration based on the prebuilt Tailwind CSS CLI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-commons/django-tailwind-cli) (👨‍💻 17 · 🔀 20 · 📥 140 · 📦 87 · 📋 46 - 4% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/django-commons/django-tailwind-cli) (👨‍💻 17 · 🔀 20 · 📥 140 · 📦 87 · 📋 46 - 4% open · ⏱️ 11.03.2026):
 
 	```
 	git clone https://github.com/oliverandrich/django-tailwind-cli
 	```
-- [PyPi](https://pypi.org/project/django-tailwind-cli) (📥 21K / month):
+- [PyPi](https://pypi.org/project/django-tailwind-cli) (📥 26K / month):
 	```
 	pip install django-tailwind-cli
 	```
 </details>
 <details><summary><b><a href="https://github.com/timonweb/pytailwindcss">pytailwindcss</a></b> (🥉18 ·  ⭐ 340) - Skip Node.js use Tailwind CSS installed directly via PyPI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/timonweb/pytailwindcss) (👨‍💻 3 · 🔀 10 · 📦 510 · 📋 13 - 7% open · ⏱️ 29.10.2025):
+- [GitHub](https://github.com/timonweb/pytailwindcss) (👨‍💻 3 · 🔀 10 · 📦 530 · 📋 15 - 20% open · ⏱️ 29.10.2025):
 
 	```
 	git clone https://github.com/timonweb/pytailwindcss
 	```
-- [PyPi](https://pypi.org/project/pytailwindcss) (📥 140K / month):
+- [PyPi](https://pypi.org/project/pytailwindcss) (📥 160K / month):
 	```
 	pip install pytailwindcss
 	```
@@ -2702,14 +2702,14 @@ _Network automation systems which use Django under the hood._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/tolomea/django-data-browser">django-data-browser</a></b> (🥇21 ·  ⭐ 380 · 📈) - Django app for user friendly querying of Django models. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/tolomea/django-data-browser">django-data-browser</a></b> (🥇21 ·  ⭐ 380) - Django app for user friendly querying of Django models. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/tolomea/django-data-browser) (👨‍💻 10 · 🔀 27 · 📦 44 · 📋 40 - 20% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/tolomea/django-data-browser) (👨‍💻 10 · 🔀 27 · 📦 44 · 📋 40 - 20% open · ⏱️ 08.03.2026):
 
 	```
 	git clone https://github.com/tolomea/django-data-browser
 	```
-- [PyPi](https://pypi.org/project/django-data-browser) (📥 6.8K / month):
+- [PyPi](https://pypi.org/project/django-data-browser) (📥 6.2K / month):
 	```
 	pip install django-data-browser
 	```
@@ -2722,7 +2722,7 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/django-tenants/django-tenants">django-tenants</a></b> (🥇33 ·  ⭐ 1.8K) - Django tenants using PostgreSQL Schemas. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-tenants/django-tenants) (👨‍💻 120 · 🔀 380 · 📦 1.3K · 📋 710 - 35% open · ⏱️ 04.02.2026):
+- [GitHub](https://github.com/django-tenants/django-tenants) (👨‍💻 120 · 🔀 390 · 📦 1.3K · 📋 710 - 35% open · ⏱️ 17.03.2026):
 
 	```
 	git clone https://github.com/django-tenants/django-tenants
@@ -2739,19 +2739,19 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/bernardopires/django-tenant-schemas
 	```
-- [PyPi](https://pypi.org/project/django-tenant-schemas) (📥 20K / month):
+- [PyPi](https://pypi.org/project/django-tenant-schemas) (📥 29K / month):
 	```
 	pip install django-tenant-schemas
 	```
 </details>
-<details><summary><b><a href="https://github.com/citusdata/django-multitenant">django-multitenant</a></b> (🥉25 ·  ⭐ 810) - Python/Django support for distributed multi-tenant databases like Postgres+Citus. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/citusdata/django-multitenant">django-multitenant</a></b> (🥉25 ·  ⭐ 820) - Python/Django support for distributed multi-tenant databases like Postgres+Citus. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/citusdata/django-multitenant) (👨‍💻 28 · 🔀 120 · 📦 87 · 📋 99 - 43% open · ⏱️ 23.12.2025):
+- [GitHub](https://github.com/citusdata/django-multitenant) (👨‍💻 28 · 🔀 120 · 📦 88 · 📋 99 - 43% open · ⏱️ 23.12.2025):
 
 	```
 	git clone https://github.com/citusdata/django-multitenant
 	```
-- [PyPi](https://pypi.org/project/django-multitenant) (📥 71K / month):
+- [PyPi](https://pypi.org/project/django-multitenant) (📥 88K / month):
 	```
 	pip install django-multitenant
 	```
@@ -2763,7 +2763,7 @@ _Network automation systems which use Django under the hood._
 	```
 	git clone https://github.com/raphaelm/django-scopes
 	```
-- [PyPi](https://pypi.org/project/django-scopes) (📥 31K / month):
+- [PyPi](https://pypi.org/project/django-scopes) (📥 37K / month):
 	```
 	pip install django-scopes
 	```
@@ -2776,12 +2776,12 @@ _Network automation systems which use Django under the hood._
 
 <details><summary><b><a href="https://github.com/django-notifications/django-notifications">django-notifications</a></b> (🥇29 ·  ⭐ 1.9K) - GitHub notifications alike app for Django. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/django-notifications/django-notifications) (👨‍💻 76 · 🔀 450 · 📦 3.1K · 📋 220 - 10% open · ⏱️ 17.07.2025):
+- [GitHub](https://github.com/django-notifications/django-notifications) (👨‍💻 76 · 🔀 450 · 📦 3.1K · 📋 220 - 11% open · ⏱️ 17.07.2025):
 
 	```
 	git clone https://github.com/django-notifications/django-notifications
 	```
-- [PyPi](https://pypi.org/project/django-notifications-hq) (📥 66K / month):
+- [PyPi](https://pypi.org/project/django-notifications-hq) (📥 69K / month):
 	```
 	pip install django-notifications-hq
 	```
@@ -2794,14 +2794,14 @@ _Network automation systems which use Django under the hood._
 
 _SaaS frameworks, subscription-based tutorials etc. which use Django under the hood._
 
-<details><summary><b><a href="https://github.com/djaodjin/djaodjin-saas">djaodjin-saas</a></b> (🥇19 ·  ⭐ 600) - Django application for software-as-service and subscription businesses. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/djaodjin/djaodjin-saas">djaodjin-saas</a></b> (🥇18 ·  ⭐ 600) - Django application for software-as-service and subscription businesses. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/djaodjin/djaodjin-saas) (👨‍💻 14 · 🔀 130 · 📦 12 · 📋 110 - 12% open · ⏱️ 18.02.2026):
+- [GitHub](https://github.com/djaodjin/djaodjin-saas) (👨‍💻 14 · 🔀 130 · 📦 12 · 📋 110 - 12% open · ⏱️ 31.03.2026):
 
 	```
 	git clone https://github.com/djaodjin/djaodjin-saas
 	```
-- [PyPi](https://pypi.org/project/djaodjin-saas) (📥 1.2K / month):
+- [PyPi](https://pypi.org/project/djaodjin-saas) (📥 460 / month):
 	```
 	pip install djaodjin-saas
 	```
@@ -2814,12 +2814,12 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <details><summary><b><a href="https://github.com/dj-stripe/dj-stripe">dj-stripe</a></b> (🥇32 ·  ⭐ 1.8K) - dj-stripe automatically syncs your Stripe Data to your local database as pre-implemented Django Models allowing you to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/dj-stripe/dj-stripe) (👨‍💻 130 · 🔀 500 · 📦 1.2K · 📋 1.1K - 5% open · ⏱️ 28.02.2026):
+- [GitHub](https://github.com/dj-stripe/dj-stripe) (👨‍💻 130 · 🔀 500 · 📦 1.3K · 📋 1.1K - 5% open · ⏱️ 15.03.2026):
 
 	```
 	git clone https://github.com/dj-stripe/dj-stripe
 	```
-- [PyPi](https://pypi.org/project/dj-stripe) (📥 280K / month):
+- [PyPi](https://pypi.org/project/dj-stripe) (📥 370K / month):
 	```
 	pip install dj-stripe
 	```
@@ -2831,43 +2831,43 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/spookylukey/django-paypal
 	```
-- [PyPi](https://pypi.org/project/django-paypal) (📥 25K / month):
+- [PyPi](https://pypi.org/project/django-paypal) (📥 31K / month):
 	```
 	pip install django-paypal
 	```
 </details>
-<details><summary><b><a href="https://github.com/jazzband/django-payments">django-payments</a></b> (🥈25 ·  ⭐ 1.2K) - Universal payment handling for Django. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/jazzband/django-payments">django-payments</a></b> (🥈26 ·  ⭐ 1.2K) - Universal payment handling for Django. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/jazzband/django-payments) (👨‍💻 71 · 🔀 280 · 📥 33 · 📦 660 · 📋 190 - 38% open · ⏱️ 23.10.2025):
+- [GitHub](https://github.com/jazzband/django-payments) (👨‍💻 72 · 🔀 280 · 📥 33 · 📦 660 · 📋 190 - 36% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/jazzband/django-payments
 	```
-- [PyPi](https://pypi.org/project/django-payments) (📥 12K / month):
+- [PyPi](https://pypi.org/project/django-payments) (📥 15K / month):
 	```
 	pip install django-payments
 	```
 </details>
 <details><summary><b><a href="https://github.com/django-getpaid/django-getpaid">django-getpaid</a></b> (🥈24 ·  ⭐ 450) - Django payments processor. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-getpaid/django-getpaid) (👨‍💻 31 · 🔀 100 · 📦 51 · 📋 62 - 6% open · ⏱️ 18.02.2026):
+- [GitHub](https://github.com/django-getpaid/django-getpaid) (👨‍💻 31 · 🔀 100 · 📦 51 · 📋 62 - 6% open · ⏱️ 25.03.2026):
 
 	```
 	git clone https://github.com/django-getpaid/django-getpaid
 	```
-- [PyPi](https://pypi.org/project/django-getpaid) (📥 11K / month):
+- [PyPi](https://pypi.org/project/django-getpaid) (📥 13K / month):
 	```
 	pip install django-getpaid
 	```
 </details>
 <details><summary><b><a href="https://github.com/pinax/pinax-stripe-light">pinax-stripe-light</a></b> (🥈21 ·  ⭐ 690 · 💤) - a payments Django app for Stripe. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pinax/pinax-stripe-light) (👨‍💻 72 · 🔀 270 · 📋 300 - 22% open · ⏱️ 28.11.2021):
+- [GitHub](https://github.com/pinax/pinax-stripe-light) (👨‍💻 72 · 🔀 260 · 📋 300 - 22% open · ⏱️ 28.11.2021):
 
 	```
 	git clone https://github.com/pinax/pinax-stripe-light
 	```
-- [PyPi](https://pypi.org/project/pinax-stripe-light) (📥 160 / month):
+- [PyPi](https://pypi.org/project/pinax-stripe-light) (📥 340 / month):
 	```
 	pip install pinax-stripe-light
 	```
@@ -2879,7 +2879,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/django-oscar/django-oscar-paypal
 	```
-- [PyPi](https://pypi.org/project/django-oscar-paypal) (📥 3.4K / month):
+- [PyPi](https://pypi.org/project/django-oscar-paypal) (📥 2K / month):
 	```
 	pip install django-oscar-paypal
 	```
@@ -2891,19 +2891,19 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/silverapp/silver
 	```
-- [PyPi](https://pypi.org/project/silver) (📥 36 / month):
+- [PyPi](https://pypi.org/project/silver) (📥 60 / month):
 	```
 	pip install silver
 	```
 </details>
-<details><summary><b><a href="https://github.com/HearthSim/dj-paypal">dj-paypal</a></b> (🥉15 ·  ⭐ 89) - Paypal integration for Django - Inspired by dj-Stripe. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/HearthSim/dj-paypal">dj-paypal</a></b> (🥉14 ·  ⭐ 90 · 💤) - Paypal integration for Django - Inspired by dj-Stripe. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/HearthSim/dj-paypal) (👨‍💻 3 · 🔀 19 · 📦 28 · 📋 9 - 44% open · ⏱️ 10.03.2025):
 
 	```
 	git clone https://github.com/HearthSim/dj-paypal
 	```
-- [PyPi](https://pypi.org/project/dj-paypal) (📥 220 / month):
+- [PyPi](https://pypi.org/project/dj-paypal) (📥 120 / month):
 	```
 	pip install dj-paypal
 	```
@@ -2915,21 +2915,9 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/oscarychen/drf-stripe-subscription
 	```
-- [PyPi](https://pypi.org/project/drf-stripe-subscription) (📥 450 / month):
+- [PyPi](https://pypi.org/project/drf-stripe-subscription) (📥 410 / month):
 	```
 	pip install drf-stripe-subscription
-	```
-</details>
-<details><summary><b><a href="https://github.com/paddle-python/dj-paddle">dj-paddle</a></b> (🥉12 ·  ⭐ 85 · 💤) - Django + Paddle made Easy!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/paddle-python/dj-paddle) (👨‍💻 7 · 🔀 32 · 📋 25 - 56% open · ⏱️ 26.03.2021):
-
-	```
-	git clone https://github.com/paddle-python/dj-paddle
-	```
-- [PyPi](https://pypi.org/project/dj-paddle) (📥 98 / month):
-	```
-	pip install dj-paddle
 	```
 </details>
 <details><summary><b><a href="https://github.com/duplxey/django-stripe-subscriptions">django-stripe-subscriptions</a></b> (🥉7 ·  ⭐ 34 · 💤) - How to handle subscription payments with Django and Stripe. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -2944,16 +2932,17 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	pip install django-stripe-subscriptions
 	```
 </details>
-<details><summary>Show 8 hidden projects...</summary>
+<details><summary>Show 9 hidden projects...</summary>
 
-- <b><a href="https://github.com/agiliq/merchant">merchant</a></b> (🥈17 ·  ⭐ 1K · 💀) - A Django app to accept payments from various payment processors via Pluggable backends. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/kangasbros/django-bitcoin">django-bitcoin</a></b> (🥈16 ·  ⭐ 180 · 💀) - bitcoin payment management for django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/agiliq/merchant">merchant</a></b> (🥈18 ·  ⭐ 1K · 💀) - A Django app to accept payments from various payment processors via Pluggable backends. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
 - <b><a href="https://github.com/kogan/django-subscriptions">django-subscriptions</a></b> (🥈16 ·  ⭐ 74 · 💀) - A django package for managing subscription states. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
 - <b><a href="https://github.com/studybuffalo/django-flexible-subscriptions">django-flexible-subscriptions</a></b> (🥉15 ·  ⭐ 250 · 💀) - A subscription and recurrent billing application for Django. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
+- <b><a href="https://github.com/kangasbros/django-bitcoin">django-bitcoin</a></b> (🥉15 ·  ⭐ 180 · 💀) - bitcoin payment management for django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/bdelate/django-flutterwave">django-flutterwave</a></b> (🥉13 ·  ⭐ 23 · 💀) - Django integration for Flutterwave Rave payments and subscriptions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/andrew-kurin/django-authorizenet">django-authorizenet</a></b> (🥉12 ·  ⭐ 85 · 💀) - Django and Authorize.NET payment gateway integration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paddle-python/dj-paddle">dj-paddle</a></b> (🥉12 ·  ⭐ 85 · 💀) - Django + Paddle made Easy!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/andrew-kurin/django-authorizenet">django-authorizenet</a></b> (🥉11 ·  ⭐ 85 · 💀) - Django and Authorize.NET payment gateway integration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/zhaque/django-subscription">django-subscription</a></b> (🥉9 ·  ⭐ 190 · 💀) - Subscriptions or Recurring Billing App for django. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/vporton/django-payee">django-payee</a></b> (🥉4 ·  ⭐ 2 · 💤) - Accept (regular and subscription) payments in Internet (currently supports PayPal). Advanced support for subscription.. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/vporton/django-payee">django-payee</a></b> (🥉3 ·  ⭐ 2 · 💤) - Accept (regular and subscription) payments in Internet (currently supports PayPal). Advanced support for subscription.. <code>❗Unlicensed</code>
 </details>
 <br>
 
@@ -2963,19 +2952,19 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <details><summary><b><a href="https://github.com/anymail/django-anymail">django-anymail</a></b> (🥇31 ·  ⭐ 1.9K) - Django email backends and webhooks for Amazon SES, Brevo, MailerSend, Mailgun, Mailjet, Mailtrap, Postmark, Postal,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/anymail/django-anymail) (👨‍💻 70 · 🔀 140 · 📥 300 · 📦 8K · 📋 250 - 2% open · ⏱️ 18.12.2025):
+- [GitHub](https://github.com/anymail/django-anymail) (👨‍💻 70 · 🔀 140 · 📥 300 · 📦 8K · 📋 250 - 3% open · ⏱️ 18.12.2025):
 
 	```
 	git clone https://github.com/anymail/django-anymail
 	```
-- [PyPi](https://pypi.org/project/django-anymail) (📥 1.8M / month):
+- [PyPi](https://pypi.org/project/django-anymail) (📥 2.1M / month):
 	```
 	pip install django-anymail
 	```
 </details>
-<details><summary><b><a href="https://github.com/django-ses/django-ses">django-ses</a></b> (🥈30 ·  ⭐ 1.1K · 📈) - A Django email backend for Amazons Simple Email Service. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/django-ses/django-ses">django-ses</a></b> (🥈30 ·  ⭐ 1.1K) - A Django email backend for Amazons Simple Email Service. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-ses/django-ses) (👨‍💻 90 · 🔀 230 · 📦 3.6K · 📋 160 - 32% open · ⏱️ 20.02.2026):
+- [GitHub](https://github.com/django-ses/django-ses) (👨‍💻 90 · 🔀 230 · 📦 3.7K · 📋 160 - 32% open · ⏱️ 05.03.2026):
 
 	```
 	git clone https://github.com/django-ses/django-ses
@@ -2985,18 +2974,6 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	pip install django-ses
 	```
 </details>
-<details><summary><b><a href="https://github.com/ui/django-post_office">django-post-office</a></b> (🥉28 ·  ⭐ 1.1K) - A Django app that allows you to send email asynchronously in Django. Supports HTML email, database backed templates.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/ui/django-post_office) (👨‍💻 86 · 🔀 250 · 📦 120 · 📋 260 - 35% open · ⏱️ 01.01.2026):
-
-	```
-	git clone https://github.com/ui/django-post_office
-	```
-- [PyPi](https://pypi.org/project/django-post-office) (📥 100K / month):
-	```
-	pip install django-post-office
-	```
-</details>
 <details><summary><b><a href="https://github.com/coddingtonbear/django-mailbox">django-mailbox</a></b> (🥉24 ·  ⭐ 380) - Import mail from POP3, IMAP, local email mailboxes or directly from Postfix or Exim4 into your Django application.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/coddingtonbear/django-mailbox) (👨‍💻 55 · 🔀 160 · 📦 230 · 📋 160 - 12% open · ⏱️ 20.06.2025):
@@ -3004,21 +2981,33 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/coddingtonbear/django-mailbox
 	```
-- [PyPi](https://pypi.org/project/django-mailbox) (📥 21K / month):
+- [PyPi](https://pypi.org/project/django-mailbox) (📥 23K / month):
 	```
 	pip install django-mailbox
 	```
 </details>
-<details><summary><b><a href="https://github.com/aio-libs/aiosmtpd">aiosmtpd</a></b> (🥉21 ·  ⭐ 360) - A reimplementation of the Python stdlib smtpd.py based on asyncio. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/aio-libs/aiosmtpd">aiosmtpd</a></b> (🥉21 ·  ⭐ 370) - A reimplementation of the Python stdlib smtpd.py based on asyncio. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/aio-libs/aiosmtpd) (👨‍💻 45 · 🔀 98 · 📥 680 · 📋 190 - 38% open · ⏱️ 18.06.2025):
+- [GitHub](https://github.com/aio-libs/aiosmtpd) (👨‍💻 45 · 🔀 99 · 📥 680 · 📋 190 - 38% open · ⏱️ 18.06.2025):
 
 	```
 	git clone https://github.com/aio-libs/aiosmtpd
 	```
-- [PyPi](https://pypi.org/project/aiosmtpd) (📥 690K / month):
+- [PyPi](https://pypi.org/project/aiosmtpd) (📥 790K / month):
 	```
 	pip install aiosmtpd
+	```
+</details>
+<details><summary><b><a href="https://github.com/ui/django-post_office">django-post-office</a></b> (🥉20 ·  ⭐ 1.1K · 📉) - A Django app that allows you to send email asynchronously in Django. Supports HTML email, database backed templates.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/ui/django-post_office) (👨‍💻 86 · 🔀 250 · 📦 120 · 📋 260 - 35% open · ⏱️ 01.01.2026):
+
+	```
+	git clone https://github.com/ui/django-post_office
+	```
+- [PyPi](https://pypi.org/project/django-post-office):
+	```
+	pip install django-post-office
 	```
 </details>
 <br>
@@ -3029,53 +3018,53 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <details><summary><b><a href="https://github.com/django-components/django-components">django-components</a></b> (🥇27 ·  ⭐ 1.5K) - Create simple reusable template components in Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/django-components/django-components) (👨‍💻 56 · 🔀 100 · 📋 360 - 20% open · ⏱️ 05.02.2026):
+- [GitHub](https://github.com/django-components/django-components) (👨‍💻 56 · 🔀 100 · 📋 370 - 20% open · ⏱️ 05.02.2026):
 
 	```
 	git clone https://github.com/django-components/django-components
 	```
-- [PyPi](https://pypi.org/project/django-components) (📥 95K / month):
+- [PyPi](https://pypi.org/project/django-components) (📥 94K / month):
 	```
 	pip install django-components
 	```
 </details>
-<details><summary><b><a href="https://github.com/wrabit/django-cotton">wrabit/django-cotton</a></b> (🥈26 ·  ⭐ 1.1K) - Enabling Modern UI Composition in Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/wrabit/django-cotton">wrabit/django-cotton</a></b> (🥇27 ·  ⭐ 1.1K) - Enabling Modern UI Composition in Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/wrabit/django-cotton) (👨‍💻 17 · 🔀 53 · 📦 310 · 📋 120 - 3% open · ⏱️ 03.02.2026):
+- [GitHub](https://github.com/wrabit/django-cotton) (👨‍💻 17 · 🔀 54 · 📦 310 · 📋 120 - 0% open · ⏱️ 21.03.2026):
 
 	```
 	git clone https://github.com/wrabit/django-cotton
 	```
-- [PyPi](https://pypi.org/project/django-cotton) (📥 220K / month):
+- [PyPi](https://pypi.org/project/django-cotton) (📥 540K / month):
 	```
 	pip install django-cotton
 	```
 </details>
 <details><summary><b><a href="https://github.com/django-compressor/django-compressor">django-compressor</a></b> (🥈24 ·  ⭐ 2.9K) - Compresses linked and inline javascript or CSS into a single cached file. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/django-compressor/django-compressor) (👨‍💻 230 · 🔀 570 · 📋 670 - 16% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/django-compressor/django-compressor) (👨‍💻 230 · 🔀 570 · 📋 670 - 16% open · ⏱️ 19.03.2026):
 
 	```
 	git clone https://github.com/django-compressor/django-compressor
 	```
-- [PyPi](https://pypi.org/project/django-compressor) (📥 1.5M / month):
+- [PyPi](https://pypi.org/project/django-compressor) (📥 1.9M / month):
 	```
 	pip install django-compressor
 	```
 </details>
-<details><summary><b><a href="https://github.com/adamchainz/django-htmx">django-htmx</a></b> (🥉23 ·  ⭐ 2K) - Extensions for using Django with htmx. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/adamchainz/django-htmx">django-htmx</a></b> (🥈24 ·  ⭐ 2K) - Extensions for using Django with htmx. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/adamchainz/django-htmx) (👨‍💻 25 · 🔀 150 · 📋 92 - 6% open · ⏱️ 14.02.2026):
+- [GitHub](https://github.com/adamchainz/django-htmx) (👨‍💻 25 · 🔀 150 · 📋 93 - 7% open · ⏱️ 16.03.2026):
 
 	```
 	git clone https://github.com/adamchainz/django-htmx
 	```
-- [PyPi](https://pypi.org/project/django-htmx) (📥 880K / month):
+- [PyPi](https://pypi.org/project/django-htmx) (📥 1.3M / month):
 	```
 	pip install django-htmx
 	```
 </details>
-<details><summary><b><a href="https://github.com/carltongibson/django-template-partials">django-template-partials</a></b> (🥉20 ·  ⭐ 650) - Reusable named inline partials for the Django Template Language. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/carltongibson/django-template-partials">django-template-partials</a></b> (🥉20 ·  ⭐ 660) - Reusable named inline partials for the Django Template Language. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/carltongibson/django-template-partials) (👨‍💻 19 · 🔀 34 · 📦 380 · ⏱️ 14.11.2025):
 
@@ -3087,14 +3076,14 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	pip install django-template-partials
 	```
 </details>
-<details><summary><b><a href="https://github.com/inertiajs/inertia-django">inertia-django</a></b> (🥉17 ·  ⭐ 570) - The Django adapter for Inertia.js. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/inertiajs/inertia-django">inertia-django</a></b> (🥉19 ·  ⭐ 580) - The Django adapter for Inertia.js. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/inertiajs/inertia-django) (👨‍💻 18 · 🔀 52 · 📦 150 · 📋 46 - 15% open · ⏱️ 06.12.2025):
+- [GitHub](https://github.com/inertiajs/inertia-django) (👨‍💻 18 · 🔀 53 · 📦 150 · 📋 47 - 17% open · ⏱️ 06.12.2025):
 
 	```
 	git clone https://github.com/inertiajs/inertia-django
 	```
-- [PyPi](https://pypi.org/project/inertia-django) (📥 60K / month):
+- [PyPi](https://pypi.org/project/inertia-django) (📥 86K / month):
 	```
 	pip install inertia-django
 	```
@@ -3105,9 +3094,9 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/wemake-services/wemake-django-template">wemake-django-template</a></b> (🥇21 ·  ⭐ 2.2K) - Bleeding edge django template focused on code quality and security. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/wemake-services/wemake-django-template">wemake-django-template</a></b> (🥇22 ·  ⭐ 2.2K) - Bleeding edge django template focused on code quality and security. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/wemake-services/wemake-django-template) (👨‍💻 56 · 🔀 220 · 📋 550 - 4% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/wemake-services/wemake-django-template) (👨‍💻 56 · 🔀 220 · 📋 550 - 3% open · ⏱️ 30.03.2026):
 
 	```
 	git clone https://github.com/wemake-services/wemake-django-template
@@ -3139,31 +3128,31 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/apptension/saas-boilerplate">saas-boilerplate</a></b> (🥇19 ·  ⭐ 2.8K) - SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS... <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/apptension/saas-boilerplate">saas-boilerplate</a></b> (🥇20 ·  ⭐ 2.9K) - SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS... <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/apptension/saas-boilerplate) (👨‍💻 41 · 🔀 390 · 📋 200 - 24% open · ⏱️ 09.03.2025):
+- [GitHub](https://github.com/apptension/saas-boilerplate) (👨‍💻 41 · 🔀 400 · 📋 200 - 24% open · ⏱️ 14.03.2026):
 
 	```
 	git clone https://github.com/apptension/saas-boilerplate
 	```
 </details>
-<details><summary><b><a href="https://github.com/vintasoftware/django-react-boilerplate">django-react-boilerplate</a></b> (🥇19 ·  ⭐ 2.2K) - Django 5, React, Tailwind 4 with Python 3 and Webpack project boilerplate. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/vintasoftware/django-react-boilerplate">django-react-boilerplate</a></b> (🥇19 ·  ⭐ 2.3K) - Django 5, React, Tailwind 4 with Python 3 and Webpack project boilerplate. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/vintasoftware/django-react-boilerplate) (👨‍💻 55 · 🔀 530 · 📋 310 - 8% open · ⏱️ 16.01.2026):
+- [GitHub](https://github.com/vintasoftware/django-react-boilerplate) (👨‍💻 55 · 🔀 540 · 📋 310 - 5% open · ⏱️ 13.03.2026):
 
 	```
 	git clone https://github.com/vintasoftware/django-react-boilerplate
 	```
 </details>
-<details><summary><b><a href="https://github.com/Healthlane-Technologies/Zango">Zango</a></b> (🥈16 ·  ⭐ 340) - Django meta-framework for building enterprise-ready custom business applications. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/Healthlane-Technologies/Zango">Zango</a></b> (🥈15 ·  ⭐ 340) - Django meta-framework for building enterprise-ready custom business applications. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/Healthlane-Technologies/Zango) (👨‍💻 16 · 🔀 65 · 📦 6 · 📋 54 - 46% open · ⏱️ 28.01.2026):
+- [GitHub](https://github.com/Healthlane-Technologies/Zango) (👨‍💻 16 · 🔀 67 · 📦 6 · 📋 54 - 46% open · ⏱️ 28.01.2026):
 
 	```
 	git clone https://github.com/Healthlane-Technologies/Zango
 	```
 </details>
-<details><summary><b><a href="https://github.com/wsvincent/lithium">Lithium</a></b> (🥈15 ·  ⭐ 2.5K) - Django starter project with. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/wsvincent/lithium">Lithium</a></b> (🥈14 ·  ⭐ 2.5K) - Django starter project with. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/wsvincent/lithium) (👨‍💻 24 · 🔀 430 · 📋 47 - 6% open · ⏱️ 19.09.2025):
 
@@ -3178,7 +3167,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/Tobi-De/falco
 	```
-- [PyPi](https://pypi.org/project/falco) (📥 97 / month):
+- [PyPi](https://pypi.org/project/falco) (📥 87 / month):
 	```
 	pip install falco
 	```
@@ -3193,7 +3182,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 </details>
 <details><summary><b><a href="https://github.com/jefftriplett/django-startproject">django-startproject</a></b> (🥈12 ·  ⭐ 280) - Django Start Project template with batteries. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/jefftriplett/django-startproject) (👨‍💻 3 · 🔀 24 · 📋 4 - 25% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/jefftriplett/django-startproject) (👨‍💻 3 · 🔀 24 · 📋 4 - 25% open · ⏱️ 29.03.2026):
 
 	```
 	git clone https://github.com/jefftriplett/django-startproject
@@ -3223,7 +3212,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	git clone https://github.com/amerkurev/django-docker-template
 	```
 </details>
-<details><summary><b><a href="https://github.com/gone/django-hydra">django-hydra</a></b> (🥉9 ·  ⭐ 97 · 💤) - A django/htmx/alpine/tailwind project template. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/gone/django-hydra">django-hydra</a></b> (🥉9 ·  ⭐ 98 · 💤) - A django/htmx/alpine/tailwind project template. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/gone/django-hydra) (👨‍💻 39 · 🔀 10 · 📋 16 - 18% open · ⏱️ 28.01.2025):
 
@@ -3256,12 +3245,12 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <details><summary><b><a href="https://github.com/evansd/whitenoise">whitenoise</a></b> (🥇34 ·  ⭐ 2.7K) - Radically simplified static file serving for Python web apps. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/evansd/whitenoise) (👨‍💻 70 · 🔀 150 · 📦 530K · 📋 250 - 10% open · ⏱️ 27.02.2026):
+- [GitHub](https://github.com/evansd/whitenoise) (👨‍💻 70 · 🔀 150 · 📦 530K · 📋 250 - 10% open · ⏱️ 15.03.2026):
 
 	```
 	git clone https://github.com/evansd/whitenoise
 	```
-- [PyPi](https://pypi.org/project/whitenoise) (📥 8.7M / month):
+- [PyPi](https://pypi.org/project/whitenoise) (📥 10M / month):
 	```
 	pip install whitenoise
 	```
@@ -3272,14 +3261,14 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/fusionbox/django-authtools">django-authtools</a></b> (🥇24 ·  ⭐ 370) - A custom User model for everybody!. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="https://github.com/fusionbox/django-authtools">django-authtools</a></b> (🥇23 ·  ⭐ 370) - A custom User model for everybody!. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
 - [GitHub](https://github.com/fusionbox/django-authtools) (👨‍💻 32 · 🔀 94 · 📦 1K · 📋 56 - 16% open · ⏱️ 29.09.2025):
 
 	```
 	git clone https://github.com/fusionbox/django-authtools
 	```
-- [PyPi](https://pypi.org/project/django-authtools) (📥 27K / month):
+- [PyPi](https://pypi.org/project/django-authtools) (📥 32K / month):
 	```
 	pip install django-authtools
 	```
@@ -3291,7 +3280,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/jcugat/django-custom-user
 	```
-- [PyPi](https://pypi.org/project/django-custom-user) (📥 38K / month):
+- [PyPi](https://pypi.org/project/django-custom-user) (📥 44K / month):
 	```
 	pip install django-custom-user
 	```
@@ -3303,12 +3292,12 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/jambonsw/django-improved-user
 	```
-- [PyPi](https://pypi.org/project/django-improved-user) (📥 5.3K / month):
+- [PyPi](https://pypi.org/project/django-improved-user) (📥 3.9K / month):
 	```
 	pip install django-improved-user
 	```
 </details>
-<details><summary><b><a href="https://github.com/jmfederico/django-use-email-as-username">django-use-email-as-username</a></b> (🥉15 ·  ⭐ 72) - A Django app to use email as username for user authentication. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/jmfederico/django-use-email-as-username">django-use-email-as-username</a></b> (🥉15 ·  ⭐ 73) - A Django app to use email as username for user authentication. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/jmfederico/django-use-email-as-username) (👨‍💻 3 · 🔀 11 · 📦 320 · ⏱️ 08.04.2025):
 
@@ -3327,7 +3316,7 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 	```
 	git clone https://github.com/carltongibson/django-unique-user-email
 	```
-- [PyPi](https://pypi.org/project/django-unique-user-email) (📥 2.7K / month):
+- [PyPi](https://pypi.org/project/django-unique-user-email) (📥 1.9K / month):
 	```
 	pip install django-unique-user-email
 	```
@@ -3338,14 +3327,14 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/tomvictor/iotcore">iotcore</a></b> (🥇13 ·  ⭐ 54 · 💤) - MQTT Broker and IoT Capabilities written in Rust for Python, Django and FastAPI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/tomvictor/iotcore">iotcore</a></b> (🥇12 ·  ⭐ 55 · 💤) - MQTT Broker and IoT Capabilities written in Rust for Python, Django and FastAPI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/tomvictor/iotcore) (👨‍💻 2 · 🔀 7 · 📦 4 · 📋 4 - 25% open · ⏱️ 01.02.2024):
 
 	```
 	git clone https://github.com/tomvictor/iotcore
 	```
-- [PyPi](https://pypi.org/project/iotcore) (📥 2.2K / month):
+- [PyPi](https://pypi.org/project/iotcore) (📥 750 / month):
 	```
 	pip install iotcore
 	```
@@ -3356,14 +3345,14 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/emmett-framework/granian">granian</a></b> (🥇32 ·  ⭐ 5.1K) - A Rust HTTP server for Python applications. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/emmett-framework/granian">granian</a></b> (🥇33 ·  ⭐ 5.2K) - A Rust HTTP server for Python applications. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/emmett-framework/granian) (👨‍💻 45 · 🔀 150 · 📦 1K · 📋 330 - 9% open · ⏱️ 24.02.2026):
+- [GitHub](https://github.com/emmett-framework/granian) (👨‍💻 45 · 🔀 150 · 📦 1.1K · 📋 340 - 9% open · ⏱️ 22.03.2026):
 
 	```
 	git clone https://github.com/emmett-framework/granian
 	```
-- [PyPi](https://pypi.org/project/granian) (📥 1.7M / month):
+- [PyPi](https://pypi.org/project/granian) (📥 2.6M / month):
 	```
 	pip install granian
 	```
@@ -3374,9 +3363,9 @@ _SaaS frameworks, subscription-based tutorials etc. which use Django under the h
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/openwisp/openwisp-monitoring">openwisp-monitoring</a></b> (🥇19 ·  ⭐ 210) - Network monitoring system written in Python and Django, designed to be extensible, programmable, scalable and easy to.. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/openwisp/openwisp-monitoring">openwisp-monitoring</a></b> (🥇18 ·  ⭐ 230) - Network monitoring system written in Python and Django, designed to be extensible, programmable, scalable and easy to.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/openwisp/openwisp-monitoring) (👨‍💻 29 · 🔀 170 · 📦 5 · 📋 310 - 13% open · ⏱️ 26.02.2026):
+- [GitHub](https://github.com/openwisp/openwisp-monitoring) (👨‍💻 30 · 🔀 170 · 📦 5 · 📋 320 - 12% open · ⏱️ 24.03.2026):
 
 	```
 	git clone https://github.com/openwisp/openwisp-monitoring
