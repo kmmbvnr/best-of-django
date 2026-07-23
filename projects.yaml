@@ -451,6 +451,11 @@ projects:
     pypi_id: django-harlequin
     labels: []
     category: development
+  - name: django-orm-lens
+    github_id: FROWNINGdev/django-orm-lens
+    pypi_id: django-orm-lens
+    labels: []
+    category: development
 
   - name: Garden
     github_id: garden-io/garden
