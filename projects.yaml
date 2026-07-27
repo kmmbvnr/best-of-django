@@ -1777,3 +1777,9 @@ projects:
     labels: []
     category: http-server
 
+
+  - name: django-orm-lens
+    github_id: FROWNINGdev/django-orm-lens
+    pypi_id: django-orm-lens
+    labels: []
+    category: development
