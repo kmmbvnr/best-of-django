@@ -1727,6 +1727,10 @@ projects:
     github_id: Healthlane-Technologies/Zango
     labels: []
     category: project-templates
+  - name: seedkit
+    github_id: viewflow/seedkit
+    labels: []
+    category: project-templates
 
   - name: whitenoise
     github_id: evansd/whitenoise
